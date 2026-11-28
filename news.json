@@ -1,44 +1,86 @@
 {
- "updatedAt": "2026-11-28T13:01:16+00:00",
+ "updatedAt": "2026-11-28T20:56:05+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-11-28T13:01:16+00:00"
+   "published": "2026-11-28T20:56:05+00:00"
   },
   {
    "city": "paris",
    "title": "17 octobre à Paris : un adolescent de 15 ans blessé par balle en marge de la manifestation, une enquête ouverte pour tentative de meurtre",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/17-octobre-a-paris-un-adolescent-de-15-ans-blesse-par-balle-en-marge-de-la-manifestation-une-enquete-ouverte-pour-tentative-de-meurtre-24-11-2026-5KXKPRTIGRCZRBKLLW3TE27CMU.php",
-   "published": "2026-11-28T13:01:16+00:00"
+   "published": "2026-11-28T20:56:05+00:00"
   },
   {
    "city": "paris",
    "title": "« Casseur-payeur » dans les lycées : la Ligue des droits de l’Homme attaque en justice Valérie Pécresse et la région Île-de-France",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/casseur-payeur-dans-les-lycees-la-ligue-des-droits-de-lhomme-attaque-en-justice-valerie-pecresse-et-la-region-ile-de-france-24-11-2026-F3AMVVOKQVEMJIXIUJ5F4IHQ2A.php",
-   "published": "2026-11-28T13:01:16+00:00"
+   "published": "2026-11-28T20:56:05+00:00"
   },
   {
    "city": "paris",
    "title": "Mobilisation du 21 novembre à Paris : un policier accusé d’avoir mis un coup de casque à un manifestant, une enquête IGPN ouverte",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/mobilisation-du-21-novembre-a-paris-un-crs-accuse-davoir-mis-un-coup-de-casque-a-un-manifestant-une-enquete-igpn-ouverte-23-11-2026-APNIW4RKKVAOVAKQ62Z4SCJK7Y.php",
-   "published": "2026-11-28T13:01:16+00:00"
+   "published": "2026-11-28T20:56:05+00:00"
   },
   {
    "city": "paris",
-   "title": "Manifestations : nouvelle journée de mobilisation samedi, notamment contre les violences faites aux femmes",
+   "title": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-28T20:53:11+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Manifestations : 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-28T12:03:47+01:00"
+   "published": "2026-11-28T20:49:24+01:00"
   },
   {
    "city": "paris",
-   "title": "Nouvelle journée de manifestation samedi, notamment contre les violences sexistes et sexuelles",
+   "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
+   "published": "2026-11-28T19:48:15+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/28/l-interdiction-de-la-vente-des-mortiers-d-artifice-utilises-dans-les-manifestations-et-dans-certains-lycees-prolongee-jusqu-au-12-decembre_6816139_3224.html",
+   "published": "2026-11-28T19:24:44+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Sindacati base proclamano sciopero generale il 4 dicembre",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_9c834279-d3a7-4948-91f3-6e8fa1c3ce02.html",
+   "published": "2026-11-28T18:47:12+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
+   "published": "2026-11-28T16:22:41+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Stramilano SottoZero a CityLife: percorso, orari e strade chiuse a Milano domenica 29 novembre",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/attualita/strade-chiuse-stramilano-sottozero-percorso-2026.html",
+   "published": "2026-11-28T13:53:57+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Partout en France, des rassemblements contre les violences faites aux femmes",
    "outlet": "France 24",
    "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
    "published": "2026-11-28T08:37:06+00:00"
@@ -441,55 +483,6 @@
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/attualita/paolo-rotelli-scontrino-ristorante.html",
    "published": "2026-11-22T11:59:17+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Photos: People rally across France over living costs, public services",
-   "outlet": "Al Jazeera",
-   "url": "https://www.aljazeera.com/gallery/2026/11/22/photos-people-rally-across-france-over-living-costs-public-services?traffic_source=rss",
-   "published": "2026-11-22T09:27:48+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Colère sociale : 82.500 manifestants dans les cortèges en France samedi et 144 interpellations, selon le ministère de l’Intérieur",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/actualite-france/en-direct-colere-sociale-laurent-nunez-appelle-les-prefets-a-la-vigilance-20261121",
-   "published": "2026-11-22T07:16:47+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Scandale de triche à l’IA en Corée du Sud : sous pression, le ministre de l’éducation démissionne",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/11/22/scandale-de-triche-a-l-ia-en-coree-du-sud-sous-pression-le-ministre-de-l-education-demissionne_6814190_3210.html",
-   "published": "2026-11-22T06:55:03+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Paris : une enfant de 12 ans interpellée en marge de la manifestation du 14 novembre",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/paris-une-enfant-de-12-ans-interpellee-en-marge-de-la-manifestation-du-14-novembre-16-11-2026-AKKDTPZC3VDLTDDMT6WOWJB5AE.php",
-   "published": "2026-11-22T06:21:50+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Data center in Lombardia, centinaia in corteo a Milano: \"Stop alla colonizzazione digitale\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/protesta-contro-data-center.html",
-   "published": "2026-11-21T18:49:32+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "In centinaia a Milano in corteo contro i data center",
-   "outlet": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/21/in-centinaia-a-milano-in-corteo-contro-i-data-center_4f28fc6a-25bb-438b-a5be-f1c20d29d9ba.html",
-   "published": "2026-11-21T17:51:01+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Milano, corteo contro i Data center: “Un pericolo per ambiente e salute, si preferisce la legge di mercato”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-contro-data-center-dznbscs2",
-   "published": "2026-11-21T16:13:24+00:00"
   }
  ]
 }
