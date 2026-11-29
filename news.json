@@ -1,26 +1,75 @@
 {
- "updatedAt": "2026-11-29T10:04:52+00:00",
+ "updatedAt": "2026-11-29T18:42:43+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
+   "published": "2026-11-29T18:42:43+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
+   "published": "2026-11-29T18:42:43+00:00"
+  },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-11-29T10:04:52+00:00"
+   "published": "2026-11-29T18:42:43+00:00"
   },
   {
    "city": "paris",
    "title": "17 octobre à Paris : un adolescent de 15 ans blessé par balle en marge de la manifestation, une enquête ouverte pour tentative de meurtre",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/17-octobre-a-paris-un-adolescent-de-15-ans-blesse-par-balle-en-marge-de-la-manifestation-une-enquete-ouverte-pour-tentative-de-meurtre-24-11-2026-5KXKPRTIGRCZRBKLLW3TE27CMU.php",
-   "published": "2026-11-29T10:04:52+00:00"
+   "published": "2026-11-29T18:42:43+00:00"
   },
   {
    "city": "paris",
    "title": "« Casseur-payeur » dans les lycées : la Ligue des droits de l’Homme attaque en justice Valérie Pécresse et la région Île-de-France",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/casseur-payeur-dans-les-lycees-la-ligue-des-droits-de-lhomme-attaque-en-justice-valerie-pecresse-et-la-region-ile-de-france-24-11-2026-F3AMVVOKQVEMJIXIUJ5F4IHQ2A.php",
-   "published": "2026-11-29T10:04:52+00:00"
+   "published": "2026-11-29T18:42:43+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "BookCity Milano chiude una 15esima edizione da record e fissa le date per il 2027",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cultura/bookcity-edizione-chiusura-ljw9246g",
+   "published": "2026-11-29T17:02:46+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-29T16:53:14+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
+   "published": "2026-11-29T16:46:15+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Stramilano SottoZero: edizione sold out con 6.200 runner a Citylife",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/sport/stramilano-sottozero-sold-out-record-massimi.html",
+   "published": "2026-11-29T15:12:43+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html",
+   "published": "2026-11-29T12:31:57+01:00"
   },
   {
    "city": "paris",
@@ -401,13 +450,6 @@
    "published": "2026-11-24T17:12:51+00:00"
   },
   {
-   "city": "paris",
-   "title": "Élèves politisés de milieux favorisés, personnels «empathiques», soutien de LFI… Un rapport dresse le portrait des perturbateurs de lycées",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/actualite-france/eleves-politises-de-milieux-favorises-personnels-empathiques-soutien-de-lfi-un-rapport-dresse-le-portrait-des-perturbateurs-de-lycees-20261124",
-   "published": "2026-11-24T16:08:32+01:00"
-  },
-  {
    "city": "milano",
    "title": "Islam politico: scontro tra Sala e Sardone sull’evento leghista in programma il 12 dicembre, il giorno di piazza Fontana",
    "outlet": "Il Giorno",
@@ -436,32 +478,11 @@
    "published": "2026-11-24T11:06:25+00:00"
   },
   {
-   "city": "paris",
-   "title": "Mort de Nahel Merzouk : la justice ordonne un procès pour meurtre à l'encontre du policier",
-   "outlet": "France 24",
-   "url": "https://www.france24.com/fr/france/20261124-mort-nahel-merzouk-justice-ordonne-proc%C3%A8s-pour-meurtre-policier",
-   "published": "2026-11-24T08:27:33+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Mouvement lycéen : la délicate et précaire reprise des cours dans les établissements les plus mobilisés",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/24/mouvement-lyceen-la-delicate-et-precaire-reprise-des-cours-dans-les-etablissements-les-plus-mobilises_6814703_3224.html",
-   "published": "2026-11-24T06:00:13+01:00"
-  },
-  {
    "city": "milano",
    "title": "L’ondata di occupazioni non si ferma e coinvolge altri quattro istituti milanesi. E lunedì 30 novembre un nuovo corteo degli studenti",
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/londata-di-occupazioni-protesta-in-cfb71da9",
    "published": "2026-11-24T05:25:01+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "'I want to destroy capitalism, not France': On the streets with the French ultra left",
-   "outlet": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-23T13:09:52+00:00"
   },
   {
    "city": "milano",
@@ -471,25 +492,11 @@
    "published": "2026-11-23T09:52:32+01:00"
   },
   {
-   "city": "paris",
-   "title": "Who is taking part in France's recent street protests?",
-   "outlet": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cw5y188vzxn8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-23T09:25:52+00:00"
-  },
-  {
    "city": "milano",
    "title": "Mattinata di passione sulle tangenziali a Milano: incidente (anche) sulla Ovest tra San Siro e Cusago, 5 km di coda",
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/cronaca/incidente-stradale/tangenziale-ovest-coda-oggi-23-novembre-2026.html",
    "published": "2026-11-23T08:13:08+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Paolo Rotellli e lo scontrino da 23mila euro: “Al ristorante spendo tra i 7 e i 30mila, ci piace bere bene\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/attualita/paolo-rotelli-scontrino-ristorante.html",
-   "published": "2026-11-22T11:59:17+01:00"
   }
  ]
 }
