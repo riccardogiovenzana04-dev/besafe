@@ -1,33 +1,40 @@
 {
- "updatedAt": "2026-11-29T18:42:43+00:00",
+ "updatedAt": "2026-11-30T00:52:06+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-11-29T18:42:43+00:00"
+   "published": "2026-11-30T00:52:06+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-11-29T18:42:43+00:00"
+   "published": "2026-11-30T00:52:06+00:00"
   },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-11-29T18:42:43+00:00"
+   "published": "2026-11-30T00:52:06+00:00"
   },
   {
    "city": "paris",
    "title": "17 octobre à Paris : un adolescent de 15 ans blessé par balle en marge de la manifestation, une enquête ouverte pour tentative de meurtre",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/17-octobre-a-paris-un-adolescent-de-15-ans-blesse-par-balle-en-marge-de-la-manifestation-une-enquete-ouverte-pour-tentative-de-meurtre-24-11-2026-5KXKPRTIGRCZRBKLLW3TE27CMU.php",
-   "published": "2026-11-29T18:42:43+00:00"
+   "published": "2026-11-30T00:52:06+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Marco Balzano (BookCity): “Non solo promozioni, volevo recuperare il ruolo intellettuale dello scrittore”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cultura/bookcity-intervista-curatore-marco-balzano-f316qcmw",
+   "published": "2026-11-29T18:56:26+00:00"
   },
   {
    "city": "paris",
@@ -63,6 +70,13 @@
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/sport/stramilano-sottozero-sold-out-record-massimi.html",
    "published": "2026-11-29T15:12:43+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "La convention des jeunes du RN à Paris perturbée : plusieurs blessés, 12 interpellations",
+   "outlet": "Le Figaro",
+   "url": "https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129",
+   "published": "2026-11-29T13:29:35+01:00"
   },
   {
    "city": "paris",
@@ -441,13 +455,6 @@
    "outlet": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/11/24/alcool-l-experimentation-en-hausse-chez-les-collegiens-et-les-lyceens-les-autres-usages-regressent-y-compris-chez-les-adultes_6814822_3224.html",
    "published": "2026-11-24T18:00:00+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Pillages du 17 octobre : un étudiant en informatique de Villejuif écroué après avoir revendu des produits de luxe",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/faits-divers/pillages-du-17-octobre-un-etudiant-en-informatique-ecroue-apres-avoir-vendu-sur-vinted-des-produits-de-luxe-voles-18-11-2026-ATP5Y3NIPZD27N54R3UZ3FPZIA.php",
-   "published": "2026-11-24T17:12:51+00:00"
   },
   {
    "city": "milano",
