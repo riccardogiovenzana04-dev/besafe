@@ -1,33 +1,75 @@
 {
- "updatedAt": "2026-11-30T09:35:08+00:00",
+ "updatedAt": "2026-11-30T22:55:07+00:00",
  "items": [
   {
-   "city": "milano",
-   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
-   "published": "2026-11-30T10:26:26+01:00"
+   "city": "paris",
+   "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
+   "published": "2026-11-30T22:55:07+00:00"
   },
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-11-30T09:35:08+00:00"
+   "published": "2026-11-30T22:55:07+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-11-30T09:35:08+00:00"
+   "published": "2026-11-30T22:55:07+00:00"
   },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-11-30T09:35:08+00:00"
+   "published": "2026-11-30T22:55:07+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Corteo a Milano contro la proiezione del film israeliano su Gaza: manifestanti proiettano il \"vero Naza\" per strada",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/presidio-contro-proiezione-naza-the-real-story.html",
+   "published": "2026-11-30T19:17:14+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "\"Albero del Dono\", il centrodestra porta gli alberelli in consiglio comunale",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/albero-dono-centrodestra-protesta-consiglio-comunale.html",
+   "published": "2026-11-30T18:48:35+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Fedez contro Lorenzo La Russa: \"Lo disprezzo profondamente\". E il consigliere ribatte: \"Banderuola senza idee\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/attualita/scontro-fedez-lorenzo-la-russa.html",
+   "published": "2026-11-30T16:44:32+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Scontro tra due auto in via dei Missaglia: una si ribalta, donna di 43 anni finisce in ospedale",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/scontro-due-auto-ribaltamento-via-dei-missaglia-donna-43-anni-ospedale-ik6rdlkb",
+   "published": "2026-11-30T14:34:51+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
+   "published": "2026-11-30T11:54:44+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Studenti in corteo a Milano tra cori e striscioni: “Gen Maranza contro dl Valditara”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-studenti-dl-valditara-n4e0thu9",
+   "published": "2026-11-30T10:00:35+00:00"
   },
   {
    "city": "paris",
@@ -455,13 +497,6 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/une-enquete-ouverte-pour-tentative-de-meurtre-sur-un-adolescent-a-paris-lors-de-la-manifestation-du-17-octobre_8298381.html#xtor=RSS-3-[lestitres]",
    "published": "2026-11-24T21:24:27+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Alcool : l’expérimentation en hausse chez les collégiens et les lycéens, les autres usages régressent, y compris chez les adultes",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/24/alcool-l-experimentation-en-hausse-chez-les-collegiens-et-les-lyceens-les-autres-usages-regressent-y-compris-chez-les-adultes_6814822_3224.html",
-   "published": "2026-11-24T18:00:00+01:00"
   },
   {
    "city": "milano",
