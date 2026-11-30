@@ -1,26 +1,33 @@
 {
- "updatedAt": "2026-11-30T00:52:06+00:00",
+ "updatedAt": "2026-11-30T09:35:08+00:00",
  "items": [
+  {
+   "city": "milano",
+   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
+   "published": "2026-11-30T10:26:26+01:00"
+  },
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-11-30T00:52:06+00:00"
+   "published": "2026-11-30T09:35:08+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-11-30T00:52:06+00:00"
+   "published": "2026-11-30T09:35:08+00:00"
   },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-11-30T00:52:06+00:00"
+   "published": "2026-11-30T09:35:08+00:00"
   },
   {
    "city": "paris",
@@ -490,20 +497,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/londata-di-occupazioni-protesta-in-cfb71da9",
    "published": "2026-11-24T05:25:01+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Occupato il liceo Berchet di Milano: \"Non vogliamo essere l'ultima ruota del carro\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/liceo-berchet-occupato-2026.html",
-   "published": "2026-11-23T09:52:32+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Mattinata di passione sulle tangenziali a Milano: incidente (anche) sulla Ovest tra San Siro e Cusago, 5 km di coda",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/incidente-stradale/tangenziale-ovest-coda-oggi-23-novembre-2026.html",
-   "published": "2026-11-23T08:13:08+01:00"
   }
  ]
 }
