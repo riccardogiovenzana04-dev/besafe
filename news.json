@@ -1,33 +1,75 @@
 {
- "updatedAt": "2026-11-30T22:55:07+00:00",
+ "updatedAt": "2026-12-01T11:35:53+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "Entre la jeunesse, l’école et la police, la défiance est une affaire de vécu, selon une étude du CNRS",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/01/entre-la-jeunesse-l-ecole-et-la-police-la-defiance-est-une-affaire-de-vecu-selon-une-etude-du-cnrs_6817186_3224.html",
+   "published": "2026-12-01T12:00:09+01:00"
+  },
   {
    "city": "paris",
    "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-11-30T22:55:07+00:00"
+   "published": "2026-12-01T11:35:53+00:00"
   },
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-11-30T22:55:07+00:00"
+   "published": "2026-12-01T11:35:53+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-11-30T22:55:07+00:00"
+   "published": "2026-12-01T11:35:53+00:00"
   },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-11-30T22:55:07+00:00"
+   "published": "2026-12-01T11:35:53+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "I licei Virgilio, Pascal e Verri si uniscono alla lista delle scuole occupate",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/virgilio-pascal-verri-occupati-j98y5rw8",
+   "published": "2026-12-01T10:41:04+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Tre nuovi licei occupati a Milano, sale la protesta degli studenti",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/scuola/tre-nuovi-licei-occupati-milano-protesta-studenti.html",
+   "published": "2026-12-01T10:07:12+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html",
+   "published": "2026-12-01T09:04:37+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "In Regione “the real story”. ProPal occupano via Gioia. E il traffico finisce in tilt",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/in-regione-the-real-story-a6bc4129",
+   "published": "2026-12-01T04:48:12+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Cambiano le regole per i data center: vincoli green e iter più complesso. Scontro politico con Pd e M5S, “è solo facciata”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/politica/data-center-regole-regione-lombardia-giunta-fontana-b97uvlou",
+   "published": "2026-12-01T01:10:00+00:00"
   },
   {
    "city": "milano",
@@ -429,13 +471,6 @@
    "published": "2026-11-25T15:24:53+01:00"
   },
   {
-   "city": "paris",
-   "title": "Parcoursup : publier les algorithmes locaux, une gageure pour les universités",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/campus/article/2026/11/25/parcoursup-publier-les-algorithmes-locaux-une-gageure-pour-les-universites_6815107_4401467.html",
-   "published": "2026-11-25T15:00:05+01:00"
-  },
-  {
    "city": "milano",
    "title": "Torna la zona rossa intorno a Rho nei giorni dell’Artigiano in Fiera 2026: ecco le misure del comitato per l'ordine e la sicurezza",
    "outlet": "Il Giorno",
@@ -492,13 +527,6 @@
    "published": "2026-11-25T00:20:00+00:00"
   },
   {
-   "city": "paris",
-   "title": "Une enquête ouverte pour tentative de meurtre sur un adolescent à Paris lors de la manifestation du 17 octobre",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/une-enquete-ouverte-pour-tentative-de-meurtre-sur-un-adolescent-a-paris-lors-de-la-manifestation-du-17-octobre_8298381.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-24T21:24:27+01:00"
-  },
-  {
    "city": "milano",
    "title": "Islam politico: scontro tra Sala e Sardone sull’evento leghista in programma il 12 dicembre, il giorno di piazza Fontana",
    "outlet": "Il Giorno",
@@ -518,20 +546,6 @@
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/cronaca/procura-generale-ricorso-assoluzione-saluti-romani-ramelli-2019.html",
    "published": "2026-11-24T12:39:08+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Saluti romani al corteo per Sergio Ramelli, la Procura Generale ricorre in Cassazione contro l’assoluzione di 23 militanti dell’estrema destra",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/saluti-romani-sergio-ramelli-ricorso-assoluzioni-eb374zzu",
-   "published": "2026-11-24T11:06:25+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "L’ondata di occupazioni non si ferma e coinvolge altri quattro istituti milanesi. E lunedì 30 novembre un nuovo corteo degli studenti",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/londata-di-occupazioni-protesta-in-cfb71da9",
-   "published": "2026-11-24T05:25:01+00:00"
   }
  ]
 }
