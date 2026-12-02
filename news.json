@@ -1,40 +1,103 @@
 {
- "updatedAt": "2026-12-01T11:35:53+00:00",
+ "updatedAt": "2026-12-02T09:28:13+00:00",
  "items": [
-  {
-   "city": "paris",
-   "title": "Entre la jeunesse, l’école et la police, la défiance est une affaire de vécu, selon une étude du CNRS",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/01/entre-la-jeunesse-l-ecole-et-la-police-la-defiance-est-une-affaire-de-vecu-selon-une-etude-du-cnrs_6817186_3224.html",
-   "published": "2026-12-01T12:00:09+01:00"
-  },
   {
    "city": "paris",
    "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-01T11:35:53+00:00"
+   "published": "2026-12-02T09:28:13+00:00"
   },
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-12-01T11:35:53+00:00"
+   "published": "2026-12-02T09:28:13+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-12-01T11:35:53+00:00"
+   "published": "2026-12-02T09:28:13+00:00"
   },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-12-01T11:35:53+00:00"
+   "published": "2026-12-02T09:28:13+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Stop agli allevamenti in gabbia: corteo animalista da piazza San Babila",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-animali-gabbia-qkw20qe4",
+   "published": "2026-12-02T09:09:02+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"La jeunesse se fait taper quand elle s'exprime\", affirme Amine Kessaci en faisant allusion à la mobilisation des lycéens",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-jeunesse-se-fait-taper-quand-elle-s-exprime-affirme-amine-kessaci-en-faisant-allusion-a-la-mobilisation-des-lyceens_8310663.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-02T08:34:46+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"On est plutôt renseignés\", \"pas vraiment pour\"… La proposition d'abaisser la majorité civique à 16 ans divise des lycéens parisiens",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/reportage-assez-matures-ou-pas-pour-voter-la-proposition-d-abaisser-la-majorite-civique-a-16-ans-divise-des-lyceens-parisiens_8310537.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-02T07:50:31+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Altre 4 scuole occupate. La preside del Verri: \"Stanotte dormirò qui\"",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/altre-4-scuole-occupate-la-91248bb1",
+   "published": "2026-12-02T05:13:50+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "« Le gouvernement disposait depuis un an d’un diagnostic et de propositions concrètes sur les difficultés des lycéens »",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/01/le-gouvernement-disposait-depuis-un-an-d-un-diagnostic-et-de-propositions-concretes-sur-les-difficultes-des-lyceens_6817270_3232.html",
+   "published": "2026-12-01T19:00:11+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Nuovo hospice di Vidas alle porte di Milano: l'ex centro sportivo diventa un polo per le cure palliative",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/attualita/hospice-vidas-vimodrone.html",
+   "published": "2026-12-01T18:30:00+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Manifestations du 1ᵉʳ décembre : revivez la journée de mobilisation",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-manifestations-du-1-decembre-ca-sent-la-fin-du-mouvement-c-est-presque-morose_6816914_3224.html",
+   "published": "2026-12-01T17:41:41+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Bagarre in Regione su \"Naza - the real story\". FdI: \"Manifestazione antisemita\". Le opposizioni: \"Chiarire l'uso del logo regionale\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/gaza-film-logo-polemiche-regione-lombardia.html",
+   "published": "2026-12-01T17:04:34+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Montagnoli (Cub), 4 dicembre sciopero generale contro carovita, precariato e riarmo",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/01/montagnoli-cub-4-dicembre-sciopero-generale-contro-carovita-precariato-e-riarmo_440843ed-5c97-47d9-8eaa-295f4c282977.html",
+   "published": "2026-12-01T14:25:08+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Entre la jeunesse, l’école et la police, la défiance est une affaire de vécu, selon une étude du CNRS",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/01/entre-la-jeunesse-l-ecole-et-la-police-la-defiance-est-une-affaire-de-vecu-selon-une-etude-du-cnrs_6817186_3224.html",
+   "published": "2026-12-01T12:00:09+01:00"
   },
   {
    "city": "milano",
@@ -63,6 +126,13 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/in-regione-the-real-story-a6bc4129",
    "published": "2026-12-01T04:48:12+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
+   "published": "2026-12-01T04:28:24+01:00"
   },
   {
    "city": "milano",
@@ -98,13 +168,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/scontro-due-auto-ribaltamento-via-dei-missaglia-donna-43-anni-ospedale-ik6rdlkb",
    "published": "2026-11-30T14:34:51+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
-   "published": "2026-11-30T11:54:44+01:00"
   },
   {
    "city": "milano",
@@ -429,39 +492,11 @@
    "published": "2026-11-26T04:37:07+00:00"
   },
   {
-   "city": "paris",
-   "title": "Violences du 17 octobre à Marseille : des ordres donnés pour \"relâcher\" des casseurs, selon le maire",
-   "outlet": "France 24",
-   "url": "https://www.france24.com/fr/france/20261125-france-violences-17-octobre-marseille-ordres-donnes-relacher-casseurs-maire-benoit-payan",
-   "published": "2026-11-25T22:36:14+00:00"
-  },
-  {
    "city": "milano",
    "title": "Migliaia in piazza Duomo a Milano per Non una di meno",
    "outlet": "ANSA Lombardia",
    "url": "https://www.ansa.it/lombardia/notizie/2026/11/25/migliaia-in-piazza-duomo-a-milano-per-non-una-di-meno_5b430c07-6e88-413e-aac3-c3187793ce24.html",
    "published": "2026-11-25T21:51:55+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Plus de 400 élèves ont été exclus définitivement de leur établissement depuis le début du mouvement lycéen, selon Edouard Geffray",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-400-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8300199.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-25T19:43:57+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Mouvement lycéen: plus de 400 élèves exclus définitivement de leur établissement depuis le début de la mobilisation",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/actualite-france/mouvement-lyceen-plus-de-400-eleves-exclus-definitivement-de-leur-etablissement-depuis-le-debut-de-la-mobilisation-20261125",
-   "published": "2026-11-25T19:43:48+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Mouvement lycéen : plus de 400 élèves exclus définitivement de leur établissement, sur les 3 000 procédures disciplinaires engagées",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/25/mouvement-lyceen-plus-de-400-eleves-exclus-definitivement-de-leur-etablissement_6815162_3224.html",
-   "published": "2026-11-25T19:17:25+01:00"
   },
   {
    "city": "milano",
@@ -483,69 +518,6 @@
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/cronaca/albero-caduto-via-tavazzano.html",
    "published": "2026-11-25T11:00:17+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Scuole occupate a Milano, sale a 15 il bilancio degli istituti coinvolti: tra denunce dei presidi e collette per i danni",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/attualita/scuole-licei-occupati-quali.html",
-   "published": "2026-11-25T08:25:16+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "A due anni dalla morte di Ramy, il dolore del padre e la fiaccolata al Corvetto: \"Aspettiamo verità e giustizia\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/fiaccolata-anniversario-morte-ramy-elgml.html",
-   "published": "2026-11-25T08:07:55+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "In monopattino e ubriaco: uomo cade e batte violentemente la testa, è grave. L'incidente",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/incidente-stradale/cade-monopattino-via-san-dionigi.html",
-   "published": "2026-11-25T06:29:16+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Corteo e fiori per Ramy: \"Non ti dimenticheremo\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-e-fiori-per-ramy-543fdfc8",
-   "published": "2026-11-25T05:45:34+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Milano onora Lea Garofalo e Denise. L’appello di don Ciotti: “Seppellirle insieme”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/milano-onora-lea-garofalo-e-4099c7ae",
-   "published": "2026-11-25T05:17:34+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Saluti romani al corteo per Ramelli, la Procura generale fa ricorso in Cassazione. “Così si insinua il fascismo”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/saluti-romani-corteo-ramelli-oa94z0so",
-   "published": "2026-11-25T00:20:00+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Islam politico: scontro tra Sala e Sardone sull’evento leghista in programma il 12 dicembre, il giorno di piazza Fontana",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/politica/islam-politico-scontro-sala-sardone-hw376rvc",
-   "published": "2026-11-24T13:58:34+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Youssef Siher torna a parlare sui social: “Resistenza fino alla liberazione, la repressione non ci ferma”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/youssef-siher-torna-a-parlare-social-resistenza-fino-alla-liberazione-h88gwbct",
-   "published": "2026-11-24T13:31:58+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Corteo Ramelli 2019: la procura generale di Milano fa ricorso in Cassazione contro l'assoluzione di 23 militanti",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/procura-generale-ricorso-assoluzione-saluti-romani-ramelli-2019.html",
-   "published": "2026-11-24T12:39:08+01:00"
   }
  ]
 }
