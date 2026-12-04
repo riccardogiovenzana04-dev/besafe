@@ -1,26 +1,82 @@
 {
- "updatedAt": "2026-12-03T11:58:36+00:00",
+ "updatedAt": "2026-12-04T07:45:43+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "Présidentielle 2027 : \"La vie politique est de plus en plus violente\", déplore le ministre des Comptes publics, après le blocage du convoi de Jordan Bardella",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T08:30:54+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Nanterre : la préfecture interdit une conférence de Raphaël Arnault, LFI met en cause Laurent Nuñez et le préfet",
+   "outlet": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/nanterre-la-prefecture-interdit-une-conference-de-raphael-arnault-lfi-met-en-cause-laurent-nunez-et-le-prefet-20261203",
+   "published": "2026-12-04T08:23:54+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mobilisations sociales : « Monsieur le président, un Etat qui mutile ceux qui l’interpellent s’abîme lui-même »",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/04/mobilisations-sociales-monsieur-le-president-un-etat-qui-mutile-ceux-qui-l-interpellent-s-abime-lui-meme_6818194_3232.html",
+   "published": "2026-12-04T08:00:25+01:00"
+  },
   {
    "city": "paris",
    "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-03T11:58:36+00:00"
+   "published": "2026-12-04T07:45:43+00:00"
   },
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-12-03T11:58:36+00:00"
+   "published": "2026-12-04T07:45:43+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-12-03T11:58:36+00:00"
+   "published": "2026-12-04T07:45:43+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Le convoi de Jordan Bardella bloqué en Guadeloupe, le patron du RN dénonce un \"guet-apens\" et dit envisager une plainte \"pour des violences\"",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T06:53:48+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Protesta contro la Ztl. Negozianti in campo: \"Morte del commercio\"",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/protesta-contro-la-ztl-negozianti-c54caf9a",
+   "published": "2026-12-04T05:04:27+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "L’interminable chantier de la réforme du lycée en toile de fond du mouvement lycéen",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-interminable-chantier-de-la-reforme-du-lycee-en-toile-de-fond-du-mouvement-lyceen_6818172_3224.html",
+   "published": "2026-12-04T05:00:28+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Elezioni comunali, il ‘battesimo’ politico di Mario Calabresi: “Sarò un sindaco gentile e rompiscatole. La sicurezza? Un diritto. Ed è di sinistra”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/politica/elezioni-comunali-mario-calabresi-h7s2ey03",
+   "published": "2026-12-04T02:40:00+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Sciopero generale a Milano: treni fermi, metro Atm a rischio e corteo da Cairoli alla Scala. La diretta",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/cronaca/sciopero/metro-atm-treni-orario-oggi-4-dicembre-2026.html",
+   "published": "2026-12-04T00:31:25+01:00"
   },
   {
    "city": "milano",
@@ -434,83 +490,6 @@
    "outlet": "BBC News",
    "url": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
    "published": "2026-11-27T10:24:24+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sicurezza a Milano: i 500 militari aggiuntivi restano in città fino a fine 2027",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/militari-fine-2027.html",
-   "published": "2026-11-27T08:33:34+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Louis Degos, bâtonnier de Paris : « L’Etat a oublié un principe essentiel de droit : la juste mesure »",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/27/louis-degos-batonnier-de-paris-l-etat-a-oublie-un-principe-essentiel-de-droit-la-juste-mesure_6815791_3224.html",
-   "published": "2026-11-27T05:15:05+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "La crostatina vince sui cracker. È scontro sulla merenda a scuola: \"Ai bambini va dato cibo sano\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/la-crostatina-vince-sui-cracker-32b7ab38",
-   "published": "2026-11-27T05:03:15+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Dagli scontri di piazza al porta a porta. De Simone e la rete con i cittadini: \"Adesso siamo punti di riferimento\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/dagli-scontri-di-piazza-al-75b6c80f",
-   "published": "2026-11-27T04:17:13+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Chants antiflics, violences, impression de « trahir »… Comment les enfants de policiers vivent le mouvement lycéen",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/faits-divers/chants-antiflics-violences-impression-de-trahir-comment-les-enfants-de-policiers-vivent-le-mouvement-lyceen-21-11-2026-IF245GJHXJB57GXXPYUWKDWAKM.php",
-   "published": "2026-11-27T03:47:55+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "A Paris, des lycéens et étudiants toujours mobilisés qui récusent tout « retour à la normale »",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/campus/article/2026/11/26/a-paris-des-lyceens-et-etudiants-toujours-mobilises-qui-recusent-tout-retour-a-la-normale_6815594_4401467.html",
-   "published": "2026-11-26T20:09:13+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Un mouvement social ne se réduit pas à ses “débouchés” »",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/11/26/un-mouvement-social-ne-se-reduit-pas-a-ses-debouches_6815562_3232.html",
-   "published": "2026-11-26T17:00:22+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Au lycée Maurice-Ravel, portraits des parents face au blocage : « Je suis d’accord sur le fond, pas forcément sur la forme »",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/26/au-lycee-maurice-ravel-portraits-des-parents-face-au-blocus-je-suis-d-accord-sur-le-fond-pas-forcement-sur-la-forme_6815561_3224.html",
-   "published": "2026-11-26T17:00:03+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "\"Pas question\" : le ministre de l’Enseignement supérieur refuse un aménagement des partiels et appelle à \"cesser\" les blocages \"immédiatement\"",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/on-est-a-peu-pres-aujourd-hui-a-20-de-fermetures-administratives-d-universites-affirme-le-ministre-de-l-enseignement-superieur_8301297.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-26T12:59:45+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Manifestation du 21 novembre à Paris : 16 stations de métro et RER fermées ce samedi",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/manifestation-du-21-novembre-a-paris-16-stations-de-metro-et-rer-fermees-ce-samedi-20-11-2026-IKEVD6NMPNDB5KZZB7AHRME65M.php",
-   "published": "2026-11-26T12:01:50+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Manifestation du 21 novembre à Paris : un parcours République-Nation pour l’acte 6 contre la vie chère",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/manifestation-du-21-novembre-a-paris-un-parcours-republique-nation-pour-lacte-6-contre-la-vie-chere-20-11-2026-P7C5G4Q7K5DORGLGPKCRPI4IFE.php",
-   "published": "2026-11-26T12:01:50+00:00"
   }
  ]
 }
