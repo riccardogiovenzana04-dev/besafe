@@ -1,19 +1,82 @@
 {
- "updatedAt": "2026-12-04T07:45:43+00:00",
+ "updatedAt": "2026-12-04T16:42:44+00:00",
  "items": [
   {
    "city": "paris",
-   "title": "Présidentielle 2027 : \"La vie politique est de plus en plus violente\", déplore le ministre des Comptes publics, après le blocage du convoi de Jordan Bardella",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T08:30:54+01:00"
+   "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
+   "published": "2026-12-04T16:42:44+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
+   "published": "2026-12-04T16:42:44+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
+   "published": "2026-12-04T16:42:44+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Sciopero generale, metro, tram e bus in servizio a Milano",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-metro-tram-e-bus-in-servizio-a-milano_68ad6398-1b4f-4de3-b3a3-113f6f96a97f.html",
+   "published": "2026-12-04T16:08:41+01:00"
   },
   {
    "city": "paris",
    "title": "Nanterre : la préfecture interdit une conférence de Raphaël Arnault, LFI met en cause Laurent Nuñez et le préfet",
    "outlet": "Le Figaro",
    "url": "https://www.lefigaro.fr/actualite-france/nanterre-la-prefecture-interdit-une-conference-de-raphael-arnault-lfi-met-en-cause-laurent-nunez-et-le-prefet-20261203",
-   "published": "2026-12-04T08:23:54+01:00"
+   "published": "2026-12-04T14:04:53+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T13:01:26+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Corteo per sciopero a Milano aperto dai lavoratori della Scala",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/corteo-per-sciopero-a-milano-aperto-dai-lavoratori-della-scala_4fefaf46-e0a8-480d-83cf-6a3de4b84d85.html",
+   "published": "2026-12-04T11:56:50+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T11:35:52+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Sciopero generale dei sindacati di base, corteo a Milano",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-dei-sindacati-di-base-corteo-a-milano_93695c19-8d24-4022-90b1-ce061d6d0614.html",
+   "published": "2026-12-04T10:49:52+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
+   "published": "2026-12-04T10:22:45+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Dans la police, des élections professionnelles sous haute tension",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/04/dans-la-police-des-elections-professionnelles-sous-haute-tension_6818198_3224.html",
+   "published": "2026-12-04T09:00:02+01:00"
   },
   {
    "city": "paris",
@@ -21,27 +84,6 @@
    "outlet": "Le Monde",
    "url": "https://www.lemonde.fr/idees/article/2026/12/04/mobilisations-sociales-monsieur-le-president-un-etat-qui-mutile-ceux-qui-l-interpellent-s-abime-lui-meme_6818194_3232.html",
    "published": "2026-12-04T08:00:25+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-04T07:45:43+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-12-04T07:45:43+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-12-04T07:45:43+00:00"
   },
   {
    "city": "paris",
@@ -441,55 +483,6 @@
    "outlet": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/11/27/lutte-contre-les-violences-faites-aux-femmes-les-associations-feministes-defileront-dans-deux-corteges-distincts-le-28-novembre-a-paris_6815914_3224.html",
    "published": "2026-11-27T18:21:10+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Scontro in Regione Lombardia per il documentario israeliano su Gaza: Sentinelli, Anpi e Cgil in presidio",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/attualita/documentario-naza-israele-regione-lombardia-presidio.html",
-   "published": "2026-11-27T17:00:08+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Paris : un sapin de Noël a pris feu sur la place du Panthéon en marge d’une manifestation étudiante",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/actualite-france/paris-un-sapin-de-noel-a-pris-feu-sur-la-place-du-pantheon-en-marge-d-une-manifestation-etudiante-20261127",
-   "published": "2026-11-27T14:12:10+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Minacce di morte alla gip Tiziana Landoni: “Ti uccideremo”. Presidio fisso sotto casa del magistrato che ha scarcerato Youssef Siher",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/minacce-di-morte-gip-tiziana-landoni-youssef-siher-cba5wxyw",
-   "published": "2026-11-27T13:57:23+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Insultes, interrogatoire violent… Enquête ouverte contre des policiers pour violences et agression sexuelle en marge d’une manifestation à Paris",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/faits-divers/insultes-interrogatoire-violent-enquete-ouverte-contre-des-policiers-pour-violences-et-agression-sexuelle-en-marge-dune-manifestation-a-paris-21-11-2026-6IAAEEN2A5GY7M5KNJFZS7KXC4.php",
-   "published": "2026-11-27T13:35:43+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Rissa con trenta persone alle porte di Milano: chiuso un bar per cinque giorni",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/saronno-rissa-bar-chiuso-cinque-giorni-questore-varese.html",
-   "published": "2026-11-27T12:59:36+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "La suspension de l'usage des grenades assourdissantes prolongée et étendue à toutes les manifestations",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/faits-divers/police/la-suspension-de-l-usage-des-grenades-assourdissantes-prolongee-et-etendue-a-toutes-les-manifestations_8302995.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-27T12:32:28+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Clashes mar European games as Macron condemns violence",
-   "outlet": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T10:24:24+00:00"
   }
  ]
 }
