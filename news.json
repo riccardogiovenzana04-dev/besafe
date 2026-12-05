@@ -1,26 +1,47 @@
 {
- "updatedAt": "2026-12-05T04:45:00+00:00",
+ "updatedAt": "2026-12-05T13:51:34+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-05T04:45:00+00:00"
+   "published": "2026-12-05T13:51:34+00:00"
   },
   {
    "city": "paris",
    "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-05T04:45:00+00:00"
+   "published": "2026-12-05T13:51:34+00:00"
   },
   {
    "city": "paris",
    "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-12-05T04:45:00+00:00"
+   "published": "2026-12-05T13:51:34+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Prima della Scala, presidio Cub ma nessun corteo: disposto piano sicurezza, modificata la viabilità",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/primja-scala-sicurezza-rd2p6bm2",
+   "published": "2026-12-05T12:19:45+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Apre l'Artigiano in Fiera a Milano con 2.700 espositori",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/05/apre-lartigiano-in-fiera-a-milano-con-2.700-espositori_2d79efe2-dfcd-4e8c-867b-37bb1dd82237.html",
+   "published": "2026-12-05T11:24:13+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-05T07:04:30+01:00"
   },
   {
    "city": "paris",
@@ -455,27 +476,6 @@
    "outlet": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
    "published": "2026-11-28T16:22:41+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "«Nous appelons à organiser un raz-de-marée féministe» : nouvelle journée de mobilisation samedi contre les violences faites aux femmes",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/flash-actu/nous-appelons-a-organiser-un-raz-de-maree-feministe-nouvelle-journee-de-mobilisation-samedi-contre-les-violences-faites-aux-femmes-20261128",
-   "published": "2026-11-28T14:26:25+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Stramilano SottoZero a CityLife: percorso, orari e strade chiuse a Milano domenica 29 novembre",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/attualita/strade-chiuse-stramilano-sottozero-percorso-2026.html",
-   "published": "2026-11-28T13:53:57+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Partout en France, des rassemblements contre les violences faites aux femmes",
-   "outlet": "France 24",
-   "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
-   "published": "2026-11-28T08:37:06+00:00"
   }
  ]
 }
