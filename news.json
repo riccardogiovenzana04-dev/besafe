@@ -1,19 +1,26 @@
 {
- "updatedAt": "2026-12-05T13:51:34+00:00",
+ "updatedAt": "2026-12-05T21:47:41+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-05T13:51:34+00:00"
+   "published": "2026-12-05T21:47:41+00:00"
   },
   {
    "city": "paris",
    "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-05T13:51:34+00:00"
+   "published": "2026-12-05T21:47:41+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "« Quand j’ai vu ma fille boire un pastis, ça m’a fait drôle » : ce que vivent les parents aux premiers verres d’alcool de leurs ados",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/05/quand-j-ai-vu-ma-fille-boire-un-pastis-ca-m-a-fait-drole-ce-que-vivent-les-parents-aux-premiers-verres-d-alcool-de-leurs-ados_6818582_6190330.html",
+   "published": "2026-12-05T19:00:09+01:00"
   },
   {
    "city": "paris",
@@ -434,48 +441,6 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
    "published": "2026-11-28T22:50:47+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Golgi Redaelli, il patrimonio immobiliare vale 135 milioni: tutti i palazzi all'asta",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/dossier/sociale/golgi-redaelli-patrimonio-immobiliare-atste-inquilini-29-novembre.html",
-   "published": "2026-11-28T22:00:00+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-28T20:53:11+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
-   "published": "2026-11-28T19:48:15+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/28/l-interdiction-de-la-vente-des-mortiers-d-artifice-utilises-dans-les-manifestations-et-dans-certains-lycees-prolongee-jusqu-au-12-decembre_6816139_3224.html",
-   "published": "2026-11-28T19:24:44+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sindacati base proclamano sciopero generale il 4 dicembre",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_9c834279-d3a7-4948-91f3-6e8fa1c3ce02.html",
-   "published": "2026-11-28T18:47:12+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
-   "published": "2026-11-28T16:22:41+01:00"
   }
  ]
 }
