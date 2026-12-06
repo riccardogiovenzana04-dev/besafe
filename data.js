@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-10-19T22:15:00+02:00",
+  checkedAt: "2026-12-06T07:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -31,6 +31,13 @@ window.P2P_DATA = {
     fi19:     { outlet: "franceinfo",     title: "Des couvre-feux partiels mis en place lundi soir à Paris, Lyon, Lille et Nice", date: "2026-10-19", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/des-couvre-feux-partiels-mis-en-place-a-paris-lyon-lille-et-nice_8244511.html" },
     lp350:    { outlet: "Le Parisien",    title: "Violences à Paris : 350 interpellations à Paris dimanche et dans la nuit", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-350-interpellations-a-paris-dimanche-et-dans-la-nuit-des-deferements-attendus-ce-lundi-19-10-2026-FBOFK535CNFHHDZR57C23BFEW4.php" },
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
+    il4dic:   { outlet: "Il Giorno",      title: "Sciopero generale in Lombardia: metro, bus e tram a rischio, a Milano la diretta", date: "2026-12-04", url: "https://www.ilgiorno.it/milano/cronaca/sciopero-generale-in-lombardia-metro-bus-e-tram-a-rischio-a-milano-la-diretta-hgqwo05q" },
+    ansa4dic: { outlet: "ANSA",           title: "Corteo per sciopero a Milano aperto dai lavoratori della Scala", date: "2026-12-04", url: "https://www.ansa.it/lombardia/notizie/2026/12/04/corteo-per-sciopero-a-milano-aperto-dai-lavoratori-della-scala_4fefaf46-e0a8-480d-83cf-6a3de4b84d85.html" },
+    scalacub: { outlet: "Sky TG24",       title: "Teatro alla Scala, Cub proclama sciopero il 4 e 7 dicembre", date: "2026-11-28", url: "https://tg24.sky.it/spettacolo/2026/11/28/teatro-alla-scala-sciopero-prima" },
+    scalasec: { outlet: "Il Giorno",      title: "Prima della Scala, presidio Cub ma nessun corteo: disposto piano sicurezza, modificata la viabilità", date: "2026-12-05", url: "https://www.ilgiorno.it/milano/cronaca/primja-scala-sicurezza-rd2p6bm2" },
+    lmrn:     { outlet: "Le Monde",       title: "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris", date: "2026-11-29", url: "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html" },
+    fi19dec:  { outlet: "franceinfo",     title: "Les appels à manifester violemment le 19 décembre se multiplient sur les réseaux sociaux", date: "2026-12-03", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-appels-a-manifester-violemment-le-19-decembre-se-multiplient-sur-les-reseaux-sociaux_8311125.html" },
+    curfnov:  { outlet: "Sortiraparis (city guide)", title: "Paris curfew extended again for Halloween weekend, October 31 and November 1", date: "2026-10-30", url: "https://www.sortiraparis.com/en/news/in-paris/articles/355062-paris-curfew-extended-again-for-halloween-weekend-october-31-and-november-1", weak: true },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
 
@@ -38,7 +45,7 @@ window.P2P_DATA = {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "watch", label: "Tense", note: "Mon 19 Oct: pushing and insults at a rally in Piazza Duomo, heavy police checks in the square. Luxury boutiques on Via Montenapoleone stayed shut. The mayor expects more trouble, so avoid the centre in the evening." },
+      status: { level: "calm", label: "Calm", note: "No violence reported since 19 Oct. Fri 4 Dec's general-strike march from Largo Cairoli ended in Piazza della Scala without clashes. Mon 7 Dec (Prima della Scala): a Cub union rally in front of the theatre, no march, with a police plan and traffic changes around Piazza della Scala." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -77,6 +84,7 @@ window.P2P_DATA = {
         { name: "Cinque Vie · Via Meravigli", kind: "line", path: [[45.4628, 9.1835], [45.4645, 9.1838], [45.4655, 9.1813]], sev: 1, days: "Sun", what: "Dispersal route.", src: ["ilpost", "sky"] },
         { name: "Piazzale Cadorna", kind: "circle", at: [45.4680, 9.1760], r: 70, sev: 1, days: "Sun", what: "Named in the live coverage as an area groups reached.", src: ["sky"] },
         { name: "Via Montenapoleone", kind: "line", path: [[45.4660, 9.1958], [45.4676, 9.1945], [45.4697, 9.1924]], sev: 1, days: "Mon 19", what: "Hermès, Chanel, Pomellato and other luxury boutiques stayed closed for fear of more looting. Some windows were broken.", src: ["ansa19"] },
+        { name: "Piazza della Scala (Prima, 7 Dec)", kind: "circle", at: [45.4674, 9.1898], r: 120, sev: 1, days: "Mon 7 Dec", what: "Precaution only: Cub union rally at the theatre (Sky TG24 gives 14:00), no march. A security plan is in place and traffic is changed around the square.", src: ["scalacub", "scalasec"] },
         { name: "Cimitero Monumentale", kind: "circle", at: [45.4855, 9.1795], r: 90, sev: 1, days: "Sat", what: "Part of Saturday's march went this way.", src: ["ilpost"] }
       ],
 
@@ -110,15 +118,17 @@ window.P2P_DATA = {
         { t: "Sun 18 · 17:07", phase: "pieces", text: "Hundreds of youths in black return to Piazza Duomo in small groups. Experts call it “mini-blitz” tactics: fast hits where police aren't.", src: ["sky"] },
         { t: "Sun 18 · evening", phase: "pieces", text: "Carrefour in Via Torino, Decathlon in Piazza Castello and shops in Via Orefici and Via Dante are hit. Groups spread to Moscova and Corso Garibaldi.", src: ["ilpost", "sky"] },
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
-        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] }
+        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
+        { t: "Fri 4 Dec · morning", phase: "peace", text: "General strike by grassroots unions. The march leaves Largo Cairoli, passes Via Larga and San Babila and ends in Piazza della Scala, opened by Scala workers. No clashes reported.", src: ["il4dic", "ansa4dic"] },
+        { t: "Mon 7 Dec · planned", phase: "tension", text: "Prima della Scala: the Cub union plans a rally in front of the theatre, with no march. Security plan and traffic changes announced.", src: ["scalacub", "scalasec"] }
       ]
     },
 
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "active", label: "Curfew tonight", note: "Mon 19 Oct, 23:00–06:00: curfew for everyone around Place de la République and Les Halles (residents, workers, shopkeepers and emergency services exempt). Protests banned in several sectors from 20:00. New clashes and looting hit Paris on Sunday night." },
-      lastIncident: "2026-10-19T02:00:00+02:00",
+      status: { level: "watch", label: "Tense", note: "The République / Les Halles night curfew was last confirmed for the night of 1–2 Nov; we found no report of it ending, so check the prefecture before going out late. Calls to protest violently on 19 Dec are spreading online. Sat 28 Nov saw clashes near a far-right youth convention (12 arrests)." },
+      lastIncident: "2026-11-28T19:30:00+01:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
       stats: {
@@ -175,7 +185,10 @@ window.P2P_DATA = {
         { t: "Sat 17 · night", phase: "after", text: "855 arrested in the Paris region. 13 officers and 2 firefighters injured.", src: ["ap"] },
         { t: "Sun 18", phase: "after", text: "557 still in custody. Macron vows to hold accountable those who “sought to bring down the Republic”.", src: ["f24", "npr"] },
         { t: "Sun 18 · night", phase: "pieces", text: "A second night of clashes and looting in Paris. 350 more arrests on Sunday and overnight.", src: ["lp350", "fi19"] },
-        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] }
+        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
+        { t: "Sun 1 Nov", phase: "tension", text: "Curfew in the République and Les Halles sectors renewed again, through the night of 1–2 Nov until 06:00. We did not find a later notice.", src: ["curfnov"] },
+        { t: "Sat 28 Nov · evening", phase: "pieces", text: "Clashes near the RN youth convention in Paris: 12 arrests, one police officer and two members of the party's security staff hurt.", src: ["lmrn"] },
+        { t: "Thu 3 Dec", phase: "tension", text: "Calls to protest violently on 19 Dec multiply on social media, in the context of the school-blockade movement.", src: ["fi19dec"] }
       ]
     }
   },
