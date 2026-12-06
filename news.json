@@ -1,26 +1,33 @@
 {
- "updatedAt": "2026-12-06T11:57:40+00:00",
+ "updatedAt": "2026-12-06T20:19:51+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
+   "published": "2026-12-06T20:19:51+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-06T15:10:20+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Controlli nella movida dei Navigli: identificate 164 persone, setacciato un locale",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/controlli-darsena-navigli-ygpdndys",
+   "published": "2026-12-06T12:40:53+00:00"
+  },
   {
    "city": "milano",
    "title": "Il Cpr di via Corelli infiamma la sfida per Milano. Majorino chiede di chiuderlo, Sardone: \"Servono più rimpatri\"",
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/politica/scontro-majorino-sardone-cpr-corelli-dicembre-2026.html",
    "published": "2026-12-06T12:29:19+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-06T12:27:42+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-06T11:57:40+00:00"
   },
   {
    "city": "paris",
@@ -399,55 +406,6 @@
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/17-octobre-a-paris-un-adolescent-de-15-ans-blesse-par-balle-en-marge-de-la-manifestation-une-enquete-ouverte-pour-tentative-de-meurtre-24-11-2026-5KXKPRTIGRCZRBKLLW3TE27CMU.php",
    "published": "2026-11-30T00:52:06+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Marco Balzano (BookCity): “Non solo promozioni, volevo recuperare il ruolo intellettuale dello scrittore”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cultura/bookcity-intervista-curatore-marco-balzano-f316qcmw",
-   "published": "2026-11-29T18:56:26+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Casseur-payeur » dans les lycées : la Ligue des droits de l’Homme attaque en justice Valérie Pécresse et la région Île-de-France",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/casseur-payeur-dans-les-lycees-la-ligue-des-droits-de-lhomme-attaque-en-justice-valerie-pecresse-et-la-region-ile-de-france-24-11-2026-F3AMVVOKQVEMJIXIUJ5F4IHQ2A.php",
-   "published": "2026-11-29T18:42:43+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "BookCity Milano chiude una 15esima edizione da record e fissa le date per il 2027",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cultura/bookcity-edizione-chiusura-ljw9246g",
-   "published": "2026-11-29T17:02:46+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-29T16:53:14+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
-   "published": "2026-11-29T16:46:15+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Stramilano SottoZero: edizione sold out con 6.200 runner a Citylife",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/sport/stramilano-sottozero-sold-out-record-massimi.html",
-   "published": "2026-11-29T15:12:43+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "La convention des jeunes du RN à Paris perturbée : plusieurs blessés, 12 interpellations",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129",
-   "published": "2026-11-29T13:29:35+01:00"
   }
  ]
 }
