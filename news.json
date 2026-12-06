@@ -1,19 +1,47 @@
 {
- "updatedAt": "2026-12-06T03:03:58+00:00",
+ "updatedAt": "2026-12-06T11:57:40+00:00",
  "items": [
+  {
+   "city": "milano",
+   "title": "Il Cpr di via Corelli infiamma la sfida per Milano. Majorino chiede di chiuderlo, Sardone: \"Servono più rimpatri\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/scontro-majorino-sardone-cpr-corelli-dicembre-2026.html",
+   "published": "2026-12-06T12:29:19+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-06T12:27:42+01:00"
+  },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-06T03:03:58+00:00"
+   "published": "2026-12-06T11:57:40+00:00"
   },
   {
    "city": "paris",
    "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-06T03:03:58+00:00"
+   "published": "2026-12-06T11:57:40+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+   "published": "2026-12-06T10:55:31+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"Un principe actif piquant et des substances pour le diffuser\" : la composition de la grenade lacrymogène MP7 dévoilée",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-un-principe-actif-piquant-et-des-substances-pour-le-diffuser-la-composition-de-la-grenade-lacrymogene-mp7-devoilee_8314992.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-06T07:00:58+01:00"
   },
   {
    "city": "paris",
@@ -420,13 +448,6 @@
    "outlet": "Le Figaro",
    "url": "https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129",
    "published": "2026-11-29T13:29:35+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html",
-   "published": "2026-11-29T12:31:57+01:00"
   }
  ]
 }
