@@ -1,12 +1,19 @@
 {
- "updatedAt": "2026-12-07T01:59:27+00:00",
+ "updatedAt": "2026-12-07T11:21:53+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
+   "published": "2026-12-07T11:21:53+00:00"
+  },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-07T01:59:27+00:00"
+   "published": "2026-12-07T11:21:53+00:00"
   },
   {
    "city": "paris",
@@ -392,13 +399,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/scontro-due-auto-ribaltamento-via-dei-missaglia-donna-43-anni-ospedale-ik6rdlkb",
    "published": "2026-11-30T14:34:51+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Studenti in corteo a Milano tra cori e striscioni: “Gen Maranza contro dl Valditara”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-studenti-dl-valditara-n4e0thu9",
-   "published": "2026-11-30T10:00:35+00:00"
   }
  ]
 }
