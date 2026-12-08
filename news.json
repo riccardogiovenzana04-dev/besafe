@@ -1,19 +1,40 @@
 {
- "updatedAt": "2026-12-08T00:41:56+00:00",
+ "updatedAt": "2026-12-08T11:19:49+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-08T00:41:56+00:00"
+   "published": "2026-12-08T11:19:49+00:00"
   },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-08T00:41:56+00:00"
+   "published": "2026-12-08T11:19:49+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html",
+   "published": "2026-12-08T06:00:26+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "La ludoteca dei bimbi imbrattata dai vandali prima dell’apertura",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/la-ludoteca-dei-bimbi-imbrattata-b8d8b974",
+   "published": "2026-12-08T05:22:57+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "La piazza dei contestatori. Cori su carovita e riarmo. E i proPal attaccano Segre",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/la-piazza-dei-contestatori-cori-1d39191a",
+   "published": "2026-12-08T04:19:54+00:00"
   },
   {
    "city": "paris",
@@ -350,55 +371,6 @@
    "outlet": "ANSA Lombardia",
    "url": "https://www.ansa.it/lombardia/notizie/2026/12/01/montagnoli-cub-4-dicembre-sciopero-generale-contro-carovita-precariato-e-riarmo_440843ed-5c97-47d9-8eaa-295f4c282977.html",
    "published": "2026-12-01T14:25:08+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Entre la jeunesse, l’école et la police, la défiance est une affaire de vécu, selon une étude du CNRS",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/01/entre-la-jeunesse-l-ecole-et-la-police-la-defiance-est-une-affaire-de-vecu-selon-une-etude-du-cnrs_6817186_3224.html",
-   "published": "2026-12-01T12:00:09+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "I licei Virgilio, Pascal e Verri si uniscono alla lista delle scuole occupate",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/virgilio-pascal-verri-occupati-j98y5rw8",
-   "published": "2026-12-01T10:41:04+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Tre nuovi licei occupati a Milano, sale la protesta degli studenti",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/scuola/tre-nuovi-licei-occupati-milano-protesta-studenti.html",
-   "published": "2026-12-01T10:07:12+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html",
-   "published": "2026-12-01T09:04:37+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "In Regione “the real story”. ProPal occupano via Gioia. E il traffico finisce in tilt",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/in-regione-the-real-story-a6bc4129",
-   "published": "2026-12-01T04:48:12+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
-   "published": "2026-12-01T04:28:24+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Cambiano le regole per i data center: vincoli green e iter più complesso. Scontro politico con Pd e M5S, “è solo facciata”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/politica/data-center-regole-regione-lombardia-giunta-fontana-b97uvlou",
-   "published": "2026-12-01T01:10:00+00:00"
   }
  ]
 }
