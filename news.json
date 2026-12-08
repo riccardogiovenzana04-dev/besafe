@@ -1,19 +1,47 @@
 {
- "updatedAt": "2026-12-07T11:21:53+00:00",
+ "updatedAt": "2026-12-08T00:41:56+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-07T11:21:53+00:00"
+   "published": "2026-12-08T00:41:56+00:00"
   },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-07T11:21:53+00:00"
+   "published": "2026-12-08T00:41:56+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-07T23:53:58+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mouvement lycéen : avec une nouvelle salve d’annonces, Sébastien Lecornu joue son va-tout pour répondre à la jeunesse",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/07/mouvement-lyceen-avec-une-nouvelle-salve-d-annonces-sebastien-lecornu-joue-son-va-tout-pour-repondre-a-la-jeunesse_6819174_3224.html",
+   "published": "2026-12-07T21:17:40+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-07T18:02:07+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "“Teatro alla Scala in lotta”, il presidio Cub nel giorno della Prima: subito stabilizzazioni e nuovi contratti",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/protesta-contratto-spettacolo-scala-prima-umstdyqa",
+   "published": "2026-12-07T14:20:30+00:00"
   },
   {
    "city": "paris",
@@ -371,34 +399,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/politica/data-center-regole-regione-lombardia-giunta-fontana-b97uvlou",
    "published": "2026-12-01T01:10:00+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Corteo a Milano contro la proiezione del film israeliano su Gaza: manifestanti proiettano il \"vero Naza\" per strada",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/presidio-contro-proiezione-naza-the-real-story.html",
-   "published": "2026-11-30T19:17:14+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "\"Albero del Dono\", il centrodestra porta gli alberelli in consiglio comunale",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/albero-dono-centrodestra-protesta-consiglio-comunale.html",
-   "published": "2026-11-30T18:48:35+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Fedez contro Lorenzo La Russa: \"Lo disprezzo profondamente\". E il consigliere ribatte: \"Banderuola senza idee\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/attualita/scontro-fedez-lorenzo-la-russa.html",
-   "published": "2026-11-30T16:44:32+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Scontro tra due auto in via dei Missaglia: una si ribalta, donna di 43 anni finisce in ospedale",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/scontro-due-auto-ribaltamento-via-dei-missaglia-donna-43-anni-ospedale-ik6rdlkb",
-   "published": "2026-11-30T14:34:51+00:00"
   }
  ]
 }
