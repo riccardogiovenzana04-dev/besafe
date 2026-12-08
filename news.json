@@ -1,19 +1,26 @@
 {
- "updatedAt": "2026-12-08T11:19:49+00:00",
+ "updatedAt": "2026-12-08T22:34:28+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-08T11:19:49+00:00"
+   "published": "2026-12-08T22:34:28+00:00"
   },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-08T11:19:49+00:00"
+   "published": "2026-12-08T22:34:28+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-08T20:31:35+01:00"
   },
   {
    "city": "paris",
@@ -336,41 +343,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/altre-4-scuole-occupate-la-91248bb1",
    "published": "2026-12-02T05:13:50+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Le gouvernement disposait depuis un an d’un diagnostic et de propositions concrètes sur les difficultés des lycéens »",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/01/le-gouvernement-disposait-depuis-un-an-d-un-diagnostic-et-de-propositions-concretes-sur-les-difficultes-des-lyceens_6817270_3232.html",
-   "published": "2026-12-01T19:00:11+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Nuovo hospice di Vidas alle porte di Milano: l'ex centro sportivo diventa un polo per le cure palliative",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/attualita/hospice-vidas-vimodrone.html",
-   "published": "2026-12-01T18:30:00+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Manifestations du 1ᵉʳ décembre : revivez la journée de mobilisation",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-manifestations-du-1-decembre-ca-sent-la-fin-du-mouvement-c-est-presque-morose_6816914_3224.html",
-   "published": "2026-12-01T17:41:41+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Bagarre in Regione su \"Naza - the real story\". FdI: \"Manifestazione antisemita\". Le opposizioni: \"Chiarire l'uso del logo regionale\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/gaza-film-logo-polemiche-regione-lombardia.html",
-   "published": "2026-12-01T17:04:34+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Montagnoli (Cub), 4 dicembre sciopero generale contro carovita, precariato e riarmo",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/01/montagnoli-cub-4-dicembre-sciopero-generale-contro-carovita-precariato-e-riarmo_440843ed-5c97-47d9-8eaa-295f4c282977.html",
-   "published": "2026-12-01T14:25:08+01:00"
   }
  ]
 }
