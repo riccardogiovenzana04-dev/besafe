@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-06T07:05:00+01:00",
+  checkedAt: "2026-12-09T07:15:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -37,6 +37,9 @@ window.P2P_DATA = {
     scalasec: { outlet: "Il Giorno",      title: "Prima della Scala, presidio Cub ma nessun corteo: disposto piano sicurezza, modificata la viabilità", date: "2026-12-05", url: "https://www.ilgiorno.it/milano/cronaca/primja-scala-sicurezza-rd2p6bm2" },
     lmrn:     { outlet: "Le Monde",       title: "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris", date: "2026-11-29", url: "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html" },
     fi19dec:  { outlet: "franceinfo",     title: "Les appels à manifester violemment le 19 décembre se multiplient sur les réseaux sociaux", date: "2026-12-03", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-appels-a-manifester-violemment-le-19-decembre-se-multiplient-sur-les-reseaux-sociaux_8311125.html" },
+    fi7dec:   { outlet: "franceinfo",     title: "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens", date: "2026-12-07", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html" },
+    lm8dec:   { outlet: "Le Monde",       title: "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension", date: "2026-12-08", url: "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html" },
+    ig8dec:   { outlet: "Il Giorno",      title: "La piazza dei contestatori. Cori su carovita e riarmo. E i proPal attaccano Segre", date: "2026-12-08", url: "https://www.ilgiorno.it/milano/cronaca/la-piazza-dei-contestatori-cori-1d39191a" },
     curfnov:  { outlet: "Sortiraparis (city guide)", title: "Paris curfew extended again for Halloween weekend, October 31 and November 1", date: "2026-10-30", url: "https://www.sortiraparis.com/en/news/in-paris/articles/355062-paris-curfew-extended-again-for-halloween-weekend-october-31-and-november-1", weak: true },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
@@ -120,14 +123,15 @@ window.P2P_DATA = {
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
         { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
         { t: "Fri 4 Dec · morning", phase: "peace", text: "General strike by grassroots unions. The march leaves Largo Cairoli, passes Via Larga and San Babila and ends in Piazza della Scala, opened by Scala workers. No clashes reported.", src: ["il4dic", "ansa4dic"] },
-        { t: "Mon 7 Dec · planned", phase: "tension", text: "Prima della Scala: the Cub union plans a rally in front of the theatre, with no march. Security plan and traffic changes announced.", src: ["scalacub", "scalasec"] }
+        { t: "Mon 7 Dec · planned", phase: "tension", text: "Prima della Scala: the Cub union plans a rally in front of the theatre, with no march. Security plan and traffic changes announced.", src: ["scalacub", "scalasec"] },
+        { t: "Mon 7 Dec · Prima", phase: "peace", text: "Il Giorno's report on the Prima rally headlines chants about the cost of living and rearmament and a pro-Palestinian verbal attack on Liliana Segre. Its headline mentions no clashes. Article text not read.", src: ["ig8dec"] }
       ]
     },
 
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense", note: "The République / Les Halles night curfew was last confirmed for the night of 1–2 Nov; we found no report of it ending, so check the prefecture before going out late. Calls to protest violently on 19 Dec are spreading online. Sat 28 Nov saw clashes near a far-right youth convention (12 arrests)." },
+      status: { level: "watch", label: "Tense", note: "The République / Les Halles night curfew was last confirmed for the night of 1–2 Nov; we found no report of it ending, so check the prefecture before going out late. Le Monde (8 Dec) calls Paris one of the last hotspots of the school movement, “under high tension”. Calls to protest violently on 19 Dec are spreading online. Sat 28 Nov saw clashes near a far-right youth convention (12 arrests)." },
       lastIncident: "2026-11-28T19:30:00+01:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -188,7 +192,9 @@ window.P2P_DATA = {
         { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
         { t: "Sun 1 Nov", phase: "tension", text: "Curfew in the République and Les Halles sectors renewed again, through the night of 1–2 Nov until 06:00. We did not find a later notice.", src: ["curfnov"] },
         { t: "Sat 28 Nov · evening", phase: "pieces", text: "Clashes near the RN youth convention in Paris: 12 arrests, one police officer and two members of the party's security staff hurt.", src: ["lmrn"] },
-        { t: "Thu 3 Dec", phase: "tension", text: "Calls to protest violently on 19 Dec multiply on social media, in the context of the school-blockade movement.", src: ["fi19dec"] }
+        { t: "Thu 3 Dec", phase: "tension", text: "Calls to protest violently on 19 Dec multiply on social media, in the context of the school-blockade movement.", src: ["fi19dec"] },
+        { t: "Mon 7 Dec", phase: "tension", text: "Prime Minister Lecornu announces new measures for school and university students (higher-education places, higher grants, lighter timetables). Some student unions say the mobilisation continues.", src: ["fi7dec"] },
+        { t: "Tue 8 Dec", phase: "tension", text: "Le Monde describes Paris and Grenoble as the last hotspots of the school movement, “under high tension”.", src: ["lm8dec"] }
       ]
     }
   },
