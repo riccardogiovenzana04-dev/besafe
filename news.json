@@ -1,19 +1,54 @@
 {
- "updatedAt": "2026-12-09T07:11:35+00:00",
+ "updatedAt": "2026-12-09T22:30:16+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-09T07:11:35+00:00"
+   "published": "2026-12-09T22:30:16+00:00"
   },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-09T07:11:35+00:00"
+   "published": "2026-12-09T22:30:16+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Olimpiadi, al Comune restano 68 milioni. La sfida su come spenderli: in pole c'è il Saini. Ma è scontro",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/olimpiadi-tesoretto-saini.html",
+   "published": "2026-12-09T19:51:50+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-09T17:37:57+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Macron rekindles France’s 80-year love affair with nuclear power",
+   "outlet": "France 24 (EN)",
+   "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
+   "published": "2026-12-09T16:10:54+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "“Milano sempre più fuori controllo”. “Non strumentalizziamo una tragedia”. La morte del 16enne accoltellato riaccende lo scontro politico",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/politica/16enne-ucciso-coltellate-sicurezza-u0v577uf",
+   "published": "2026-12-09T13:38:20+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Riccardo Argint ucciso, scontro politico sulla sicurezza. La Lega: \"Servono più militari\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/riccardo-argint-ucciso-scontro-politico-sulla-sicurezza-la-lega-servono-piu-militari.html",
+   "published": "2026-12-09T13:03:02+01:00"
   },
   {
    "city": "paris",
@@ -315,27 +350,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/sciopero-4-dicembre-2026-corteo-trasporti-orari-x6fcv9hk",
    "published": "2026-12-03T02:00:00+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php",
-   "published": "2026-12-02T09:28:13+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Stop agli allevamenti in gabbia: corteo animalista da piazza San Babila",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-animali-gabbia-qkw20qe4",
-   "published": "2026-12-02T09:09:02+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "\"La jeunesse se fait taper quand elle s'exprime\", affirme Amine Kessaci en faisant allusion à la mobilisation des lycéens",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-jeunesse-se-fait-taper-quand-elle-s-exprime-affirme-amine-kessaci-en-faisant-allusion-a-la-mobilisation-des-lyceens_8310663.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-02T08:34:46+01:00"
   }
  ]
 }
