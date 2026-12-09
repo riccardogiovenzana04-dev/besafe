@@ -1,19 +1,26 @@
 {
- "updatedAt": "2026-12-08T22:34:28+00:00",
+ "updatedAt": "2026-12-09T07:11:35+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-08T22:34:28+00:00"
+   "published": "2026-12-09T07:11:35+00:00"
   },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-08T22:34:28+00:00"
+   "published": "2026-12-09T07:11:35+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Des voyages en car \"anti-vie chère\" en Espagne : \"99% de nos clients viennent de France !\"",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-09T06:59:42+01:00"
   },
   {
    "city": "paris",
@@ -329,20 +336,6 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-jeunesse-se-fait-taper-quand-elle-s-exprime-affirme-amine-kessaci-en-faisant-allusion-a-la-mobilisation-des-lyceens_8310663.html#xtor=RSS-3-[lestitres]",
    "published": "2026-12-02T08:34:46+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "\"On est plutôt renseignés\", \"pas vraiment pour\"… La proposition d'abaisser la majorité civique à 16 ans divise des lycéens parisiens",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/reportage-assez-matures-ou-pas-pour-voter-la-proposition-d-abaisser-la-majorite-civique-a-16-ans-divise-des-lyceens-parisiens_8310537.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-02T07:50:31+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Altre 4 scuole occupate. La preside del Verri: \"Stanotte dormirò qui\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/altre-4-scuole-occupate-la-91248bb1",
-   "published": "2026-12-02T05:13:50+00:00"
   }
  ]
 }
