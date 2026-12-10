@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-09T07:15:00+01:00",
+  checkedAt: "2026-12-10T19:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -41,6 +41,7 @@ window.P2P_DATA = {
     lm8dec:   { outlet: "Le Monde",       title: "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension", date: "2026-12-08", url: "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html" },
     ig8dec:   { outlet: "Il Giorno",      title: "La piazza dei contestatori. Cori su carovita e riarmo. E i proPal attaccano Segre", date: "2026-12-08", url: "https://www.ilgiorno.it/milano/cronaca/la-piazza-dei-contestatori-cori-1d39191a" },
     curfnov:  { outlet: "Sortiraparis (city guide)", title: "Paris curfew extended again for Halloween weekend, October 31 and November 1", date: "2026-10-30", url: "https://www.sortiraparis.com/en/news/in-paris/articles/355062-paris-curfew-extended-again-for-halloween-weekend-october-31-and-november-1", weak: true },
+    fi1209:   { outlet: "franceinfo",     title: "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray", date: "2026-12-09", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html" },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
 
@@ -194,7 +195,8 @@ window.P2P_DATA = {
         { t: "Sat 28 Nov · evening", phase: "pieces", text: "Clashes near the RN youth convention in Paris: 12 arrests, one police officer and two members of the party's security staff hurt.", src: ["lmrn"] },
         { t: "Thu 3 Dec", phase: "tension", text: "Calls to protest violently on 19 Dec multiply on social media, in the context of the school-blockade movement.", src: ["fi19dec"] },
         { t: "Mon 7 Dec", phase: "tension", text: "Prime Minister Lecornu announces new measures for school and university students (higher-education places, higher grants, lighter timetables). Some student unions say the mobilisation continues.", src: ["fi7dec"] },
-        { t: "Tue 8 Dec", phase: "tension", text: "Le Monde describes Paris and Grenoble as the last hotspots of the school movement, “under high tension”.", src: ["lm8dec"] }
+        { t: "Tue 8 Dec", phase: "tension", text: "Le Monde describes Paris and Grenoble as the last hotspots of the school movement, “under high tension”.", src: ["lm8dec"] },
+        { t: "Wed 9 Dec", phase: "after", text: "The Education Minister says more than 1,000 pupils have been permanently excluded for violence since the movement began (headline only; article not readable).", src: ["fi1209"] }
       ]
     }
   },
