@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-10-19T22:15:00+02:00",
+  checkedAt: "2026-12-10T19:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -31,6 +31,12 @@ window.P2P_DATA = {
     fi19:     { outlet: "franceinfo",     title: "Des couvre-feux partiels mis en place lundi soir à Paris, Lyon, Lille et Nice", date: "2026-10-19", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/des-couvre-feux-partiels-mis-en-place-a-paris-lyon-lille-et-nice_8244511.html" },
     lp350:    { outlet: "Le Parisien",    title: "Violences à Paris : 350 interpellations à Paris dimanche et dans la nuit", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-350-interpellations-a-paris-dimanche-et-dans-la-nuit-des-deferements-attendus-ce-lundi-19-10-2026-FBOFK535CNFHHDZR57C23BFEW4.php" },
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
+    lm1208:   { outlet: "Le Monde",       title: "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension", date: "2026-12-08", url: "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html" },
+    fi1207:   { outlet: "franceinfo",     title: "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante", date: "2026-12-07", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html" },
+    fi1209:   { outlet: "franceinfo",     title: "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray", date: "2026-12-09", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html" },
+    f24ban:   { outlet: "France 24",      title: "Les rassemblements autour de certains lycées et universités interdits à Paris", date: "2026-11-15", url: "https://www.france24.com/fr/france/20261115-les-rassemblements-autour-de-certains-lyc%C3%A9es-et-universit%C3%A9s-interdits-%C3%A0-paris" },
+    ansa1204: { outlet: "ANSA Lombardia", title: "Sciopero generale, metro, tram e bus in servizio a Milano", date: "2026-12-04", url: "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-metro-tram-e-bus-in-servizio-a-milano_68ad6398-1b4f-4de3-b3a3-113f6f96a97f.html" },
+    ig1205:   { outlet: "Il Giorno",      title: "Prima della Scala, presidio Cub ma nessun corteo: disposto piano sicurezza, modificata la viabilità", date: "2026-12-05", url: "https://www.ilgiorno.it/milano/cronaca/primja-scala-sicurezza-rd2p6bm2" },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
 
@@ -38,7 +44,7 @@ window.P2P_DATA = {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "watch", label: "Tense", note: "Mon 19 Oct: pushing and insults at a rally in Piazza Duomo, heavy police checks in the square. Luxury boutiques on Via Montenapoleone stayed shut. The mayor expects more trouble, so avoid the centre in the evening." },
+      status: { level: "calm", label: "Calm", note: "No new clashes or looting found since 19 Oct. The 4 Dec general-strike march and the 7 Dec protest at La Scala were reported without trouble, with extra police and changed traffic around the Scala. Expect closed streets near Piazza della Scala on protest days." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -110,14 +116,16 @@ window.P2P_DATA = {
         { t: "Sun 18 · 17:07", phase: "pieces", text: "Hundreds of youths in black return to Piazza Duomo in small groups. Experts call it “mini-blitz” tactics: fast hits where police aren't.", src: ["sky"] },
         { t: "Sun 18 · evening", phase: "pieces", text: "Carrefour in Via Torino, Decathlon in Piazza Castello and shops in Via Orefici and Via Dante are hit. Groups spread to Moscova and Corso Garibaldi.", src: ["ilpost", "sky"] },
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
-        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] }
+        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
+        { t: "Fri 4 Dec", phase: "peace", text: "General strike by grassroots unions with a march through the centre. Metro, tram and bus kept running. Headlines report no clashes.", src: ["ansa1204"] },
+        { t: "Sat 5 – Mon 7 Dec", phase: "peace", text: "Union protest at La Scala on the opening night, with no march. A security plan was put in place and traffic was changed around the theatre.", src: ["ig1205"] }
       ]
     },
 
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "active", label: "Curfew tonight", note: "Mon 19 Oct, 23:00–06:00: curfew for everyone around Place de la République and Les Halles (residents, workers, shopkeepers and emergency services exempt). Protests banned in several sectors from 20:00. New clashes and looting hit Paris on Sunday night." },
+      status: { level: "watch", label: "Tense, schools", note: "The high-school movement continues: Le Monde (8 Dec) calls Paris one of the last hotspots, still under high tension. Avoid the streets around blockaded lycées and university sites on weekdays. The October curfew (19 Oct) was a one-night measure and we found no report that it is still in force." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -175,7 +183,11 @@ window.P2P_DATA = {
         { t: "Sat 17 · night", phase: "after", text: "855 arrested in the Paris region. 13 officers and 2 firefighters injured.", src: ["ap"] },
         { t: "Sun 18", phase: "after", text: "557 still in custody. Macron vows to hold accountable those who “sought to bring down the Republic”.", src: ["f24", "npr"] },
         { t: "Sun 18 · night", phase: "pieces", text: "A second night of clashes and looting in Paris. 350 more arrests on Sunday and overnight.", src: ["lp350", "fi19"] },
-        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] }
+        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
+        { t: "Sun 15 Nov", phase: "tension", text: "The police prefecture bans unannounced gatherings near some Paris lycées and university sites, citing blockades. This is the ban as announced; we could not confirm that it is still in force.", src: ["f24ban"] },
+        { t: "Mon 7 Dec", phase: "tension", text: "Prime Minister Lecornu announces new measures for pupils and students. One student union (Fage) calls for an end to the mobilisation; Unef and Union étudiante do not.", src: ["fi1207"] },
+        { t: "Tue 8 Dec", phase: "tension", text: "Le Monde reports the last hotspots of mobilisation, from Paris to Grenoble, remain under high tension.", src: ["lm1208"] },
+        { t: "Wed 9 Dec", phase: "after", text: "The Education Minister says more than 1,000 pupils have been permanently excluded for violence since the movement began.", src: ["fi1209"] }
       ]
     }
   },
