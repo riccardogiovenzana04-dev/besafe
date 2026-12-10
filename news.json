@@ -1,19 +1,54 @@
 {
- "updatedAt": "2026-12-09T22:30:16+00:00",
+ "updatedAt": "2026-12-10T10:50:40+00:00",
  "items": [
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-09T22:30:16+00:00"
+   "published": "2026-12-10T10:50:40+00:00"
   },
   {
    "city": "paris",
    "title": "« Des élèves en souffrance psychologique » : les parents de 22 établissements scolaires d’Île-de-France réclament la fin des blocages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/des-eleves-en-souffrance-psychologique-les-parents-de-22-etablissements-scolaires-dile-de-france-reclament-la-fin-des-blocages-04-12-2026-PKTZYKL7PBDYFNCOMGVEO2IUBE.php",
-   "published": "2026-12-09T22:30:16+00:00"
+   "published": "2026-12-10T10:50:40+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Il quartiere ricorda Riccardo Argint con una veglia e una fiaccolata: \"Quante volte i giovani si sono trovati col coltello alla gola\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/cronaca/omicidio/fiaccolata-veglia-riccardo-argint-.html",
+   "published": "2026-12-10T06:32:49+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "« Maintenant, c’est compliqué pour moi de croiser la police » : entre charges, coups ou grenades, des lycéens témoignent de violences policières devenues banales lors des blocages",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/10/maintenant-c-est-complique-pour-moi-de-croiser-la-police-des-lyceens-temoignent-de-la-banalite-des-violences-policieres-lors-des-blocages_6820221_3224.html",
+   "published": "2026-12-10T06:00:29+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "A son procès pour atteinte à la vie privée, Kamel Daoud défend le droit de l’écrivain « à puiser dans la réalité »",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/10/a-son-proces-pour-atteinte-a-la-vie-privee-kamel-daoud-defend-le-droit-de-l-ecrivain-a-puiser-dans-la-realite_6820147_3224.html",
+   "published": "2026-12-10T05:15:08+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "La morte di Riccardo e lo scontro politico sulla sicurezza: “Ora niente speculazioni”, \"No, i cittadini non sono ascoltati”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/morte-riccardo-scontro-politico-sicurezza-r0dbien8",
+   "published": "2026-12-10T01:00:00+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Salone del Mobile, un valore d’oro: il design tocca i 255 milioni per la spesa turistica a Milano. Ma è allarme sul caro-hotel",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/salone-mobile-valore-oro-design-255-milioni-spesa-turistica-t70pu7w4",
+   "published": "2026-12-10T01:00:00+00:00"
   },
   {
    "city": "milano",
@@ -28,6 +63,13 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-[lestitres]",
    "published": "2026-12-09T17:37:57+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+   "published": "2026-12-09T17:05:41+00:00"
   },
   {
    "city": "paris",
@@ -301,55 +343,6 @@
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/cronaca/sciopero/metro-atm-treni-orario-oggi-4-dicembre-2026.html",
    "published": "2026-12-04T00:31:25+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sciopero generale: a Milano i lavoratori scendono in piazza in corteo: il percorso e le strade chiuse",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/sciopero/strade-chiuse-corteo-generale-4-dicembre-2026.html",
-   "published": "2026-12-03T09:42:52+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Les appels à manifester violemment le 19 décembre se multiplient sur les réseaux sociaux",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-appels-a-manifester-violemment-le-19-decembre-se-multiplient-sur-les-reseaux-sociaux_8311125.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-03T09:39:17+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sciopero generale il 3 e 4 dicembre: dal corteo in centro a Milano allo stop per treni, metro, tram e bus Atm",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/sciopero/metro-atm-treni-orari-3-4-dicembre-2026.html",
-   "published": "2026-12-03T09:02:24+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "A Marseille, le préfet Witkowski annonce la création d’une BRAV-M",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/03/a-marseille-le-prefet-witkowski-annonce-la-creation-d-une-brav-m_6817838_3224.html",
-   "published": "2026-12-03T08:25:01+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Zero welfare e stipendi ridotti. Dipendenti in corteo al Bassini: \"Eravamo eroi, ora fantasmi\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/zero-welfare-e-stipendi-ridotti-cf41d799",
-   "published": "2026-12-03T05:33:20+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Vetrine, dehor, ciclabili e spazi verdi. Rivoluzione da oltre 600mila euro: \"Proteggiamo le attività dalla crisi\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/vetrine-dehor-ciclabili-e-spazi-261ff4a4",
-   "published": "2026-12-03T05:32:04+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sciopero generale del 4 dicembre a Milano: corteo in città e trasporti a rischio, ecco gli orari. E c'è il rebus Scala",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/sciopero-4-dicembre-2026-corteo-trasporti-orari-x6fcv9hk",
-   "published": "2026-12-03T02:00:00+00:00"
   }
  ]
 }
