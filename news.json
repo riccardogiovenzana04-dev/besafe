@@ -1,12 +1,26 @@
 {
- "updatedAt": "2026-12-10T10:50:40+00:00",
+ "updatedAt": "2026-12-11T04:14:26+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "Malgré Céline Dion, le tourisme en très léger recul à Paris : la faute aux émeutes ?",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/malgre-celine-dion-le-tourisme-en-tres-leger-recul-a-paris-la-faute-aux-emeutes-10-12-2026-SMLLHHHZ35FMTNG4SMKS723AC4.php",
+   "published": "2026-12-11T04:14:26+00:00"
+  },
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-10T10:50:40+00:00"
+   "published": "2026-12-11T04:14:26+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Sedicenne ucciso a Milano, sospetti su due giovani",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/10/sedicenne-ucciso-a-milano-sospetti-su-due-giovani_2b552dc0-14e4-40de-b355-86e69b339d66.html",
+   "published": "2026-12-10T15:22:08+01:00"
   },
   {
    "city": "paris",
@@ -322,27 +336,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/protesta-contro-la-ztl-negozianti-c54caf9a",
    "published": "2026-12-04T05:04:27+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "L’interminable chantier de la réforme du lycée en toile de fond du mouvement lycéen",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-interminable-chantier-de-la-reforme-du-lycee-en-toile-de-fond-du-mouvement-lyceen_6818172_3224.html",
-   "published": "2026-12-04T05:00:28+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Elezioni comunali, il ‘battesimo’ politico di Mario Calabresi: “Sarò un sindaco gentile e rompiscatole. La sicurezza? Un diritto. Ed è di sinistra”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/politica/elezioni-comunali-mario-calabresi-h7s2ey03",
-   "published": "2026-12-04T02:40:00+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sciopero generale a Milano: treni fermi, metro Atm a rischio e corteo da Cairoli alla Scala. La diretta",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/sciopero/metro-atm-treni-orario-oggi-4-dicembre-2026.html",
-   "published": "2026-12-04T00:31:25+01:00"
   }
  ]
 }
