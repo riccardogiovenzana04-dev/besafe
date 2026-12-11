@@ -1,19 +1,54 @@
 {
- "updatedAt": "2026-12-11T04:14:26+00:00",
+ "updatedAt": "2026-12-11T21:03:15+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Malgré Céline Dion, le tourisme en très léger recul à Paris : la faute aux émeutes ?",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/malgre-celine-dion-le-tourisme-en-tres-leger-recul-a-paris-la-faute-aux-emeutes-10-12-2026-SMLLHHHZ35FMTNG4SMKS723AC4.php",
-   "published": "2026-12-11T04:14:26+00:00"
+   "published": "2026-12-11T21:03:15+00:00"
   },
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-11T04:14:26+00:00"
+   "published": "2026-12-11T21:03:15+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Il sindaco Beppe Sala: \"I coltelli che girano sono aumentati a dismisura, non solo a Milano\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/cronaca/omicidio-via-dezza-sala-coltelli.html",
+   "published": "2026-12-11T20:01:34+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Cortei e strade chiuse a Milano nel weekend del 12 e 13 dicembre: tutti i percorsi e i divieti dal centro a Lambrate",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/attualita/strade-chiuse-cortei-weekend-12-13-dicembre.html",
+   "published": "2026-12-11T19:54:54+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "domenica 8/11 milano – ora! con favero (bocconi) e boldrin su proteste e carovita",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/domenica-8-11-milano-ora-con-favero-bocconi-e-boldrin-su-proteste-e-carovita-15549098.html",
+   "published": "2026-12-11T15:02:35+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Scontro tra auto nel Milanese, un morto e un ferito",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/11/scontro-tra-auto-nel-milanese-un-morto-e-un-ferito_7f233afb-eb84-46c5-80d1-254dba88b1bb.html",
+   "published": "2026-12-11T11:22:49+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Incidente mortale a Carpiano: nello scontro frontale perde la vita un automobilista di 29 anni",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/incidente-morto-carpiano-morto-29-anni-qtv45un7",
+   "published": "2026-12-11T06:17:37+00:00"
   },
   {
    "city": "milano",
@@ -252,90 +287,6 @@
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
    "published": "2026-12-05T04:45:00+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Scala dedica anteprima giovani all'opera di Kyev bombardata",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/scala-dedica-anteprima-giovani-allopera-di-kyev-bombardata_34059237-933b-490c-acbd-d26da1e67c8f.html",
-   "published": "2026-12-04T19:03:40+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sciopero generale, metro, tram e bus in servizio a Milano",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-metro-tram-e-bus-in-servizio-a-milano_68ad6398-1b4f-4de3-b3a3-113f6f96a97f.html",
-   "published": "2026-12-04T16:08:41+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Nanterre : la préfecture interdit une conférence de Raphaël Arnault, LFI met en cause Laurent Nuñez et le préfet",
-   "outlet": "Le Figaro",
-   "url": "https://www.lefigaro.fr/actualite-france/nanterre-la-prefecture-interdit-une-conference-de-raphael-arnault-lfi-met-en-cause-laurent-nunez-et-le-prefet-20261203",
-   "published": "2026-12-04T14:04:53+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T13:01:26+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Corteo per sciopero a Milano aperto dai lavoratori della Scala",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/corteo-per-sciopero-a-milano-aperto-dai-lavoratori-della-scala_4fefaf46-e0a8-480d-83cf-6a3de4b84d85.html",
-   "published": "2026-12-04T11:56:50+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T11:35:52+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sciopero generale dei sindacati di base, corteo a Milano",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-dei-sindacati-di-base-corteo-a-milano_93695c19-8d24-4022-90b1-ce061d6d0614.html",
-   "published": "2026-12-04T10:49:52+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
-   "published": "2026-12-04T10:22:45+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Dans la police, des élections professionnelles sous haute tension",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/04/dans-la-police-des-elections-professionnelles-sous-haute-tension_6818198_3224.html",
-   "published": "2026-12-04T09:00:02+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Mobilisations sociales : « Monsieur le président, un Etat qui mutile ceux qui l’interpellent s’abîme lui-même »",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/04/mobilisations-sociales-monsieur-le-president-un-etat-qui-mutile-ceux-qui-l-interpellent-s-abime-lui-meme_6818194_3232.html",
-   "published": "2026-12-04T08:00:25+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Le convoi de Jordan Bardella bloqué en Guadeloupe, le patron du RN dénonce un \"guet-apens\" et dit envisager une plainte \"pour des violences\"",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T06:53:48+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Protesta contro la Ztl. Negozianti in campo: \"Morte del commercio\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/protesta-contro-la-ztl-negozianti-c54caf9a",
-   "published": "2026-12-04T05:04:27+00:00"
   }
  ]
 }
