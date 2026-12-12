@@ -1,19 +1,54 @@
 {
- "updatedAt": "2026-12-11T21:03:15+00:00",
+ "updatedAt": "2026-12-12T11:10:06+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Malgré Céline Dion, le tourisme en très léger recul à Paris : la faute aux émeutes ?",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/malgre-celine-dion-le-tourisme-en-tres-leger-recul-a-paris-la-faute-aux-emeutes-10-12-2026-SMLLHHHZ35FMTNG4SMKS723AC4.php",
-   "published": "2026-12-11T21:03:15+00:00"
+   "published": "2026-12-12T11:10:06+00:00"
   },
   {
    "city": "paris",
    "title": "« J’ai regardé tout Netflix, maintenant je saigne YouTube » : cours reportés, ennui, décrochage, ces lycéens en plein désarroi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/jai-regarde-tout-netflix-maintenant-je-saigne-youtube-cours-reportes-ennui-decrochage-ces-lyceens-en-plein-desarroi-07-12-2026-PSDBYXSK4FGN5PRAKOFTGIOSK4.php",
-   "published": "2026-12-11T21:03:15+00:00"
+   "published": "2026-12-12T11:10:06+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Notte da incubo sulla Binasca. Scontro frontale tra due auto. Ventinovenne perde la vita",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/notte-da-incubo-sulla-binasca-adb65d21",
+   "published": "2026-12-12T05:33:16+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Data center, è scontro . Comitato ricorre al Tar: \"Stop al piano attuativo. Troppe le criticità\"",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/data-center-e-scontro-1ee080da",
+   "published": "2026-12-12T05:13:09+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Présidentielle 2027 : la jeunesse lycéenne peut-elle peser sur le scrutin ?",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/podcasts/article/2026/12/12/presidentielle-2027-la-jeunesse-lyceenne-peut-elle-peser-sur-le-scrutin_6821042_5463015.html",
+   "published": "2026-12-12T05:00:22+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "I trafficanti di farmaci saccheggiano l’ospedale Bassini di Cinisello Balsamo: bottino da un milione",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/-trafficanti-di-farmaci-saccheggiano-ospedale-bassini-i-cinisello-balsamo-aecuyj0o",
+   "published": "2026-12-12T01:00:00+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Piazza Fontana, l’anniversario della strage. “Non è solo una data. Noi contro l’indifferenza”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/strage-piazza-fontana-studentesse-discorso-anniversario-jwyn559h",
+   "published": "2026-12-12T01:00:00+00:00"
   },
   {
    "city": "milano",
@@ -266,27 +301,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/primja-scala-sicurezza-rd2p6bm2",
    "published": "2026-12-05T12:19:45+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Apre l'Artigiano in Fiera a Milano con 2.700 espositori",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/05/apre-lartigiano-in-fiera-a-milano-con-2.700-espositori_2d79efe2-dfcd-4e8c-867b-37bb1dd82237.html",
-   "published": "2026-12-05T11:24:13+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "\"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-05T07:04:30+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Paris : 17 interpellations, un policier et deux membres du service d’ordre du RN blessés en marge d’un meeting samedi",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/faits-divers/paris-douze-interpellations-un-policier-et-deux-membres-du-service-dordre-du-rn-blesses-en-marge-dun-meeting-samedi-29-11-2026-JZV5BO2ULJCLDDRDZ6W6SQNFIY.php",
-   "published": "2026-12-05T04:45:00+00:00"
   }
  ]
 }
