@@ -1,12 +1,54 @@
 {
- "updatedAt": "2026-12-12T11:10:06+00:00",
+ "updatedAt": "2026-12-13T02:57:39+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "Blocage de lycées à Paris : la préfecture interdit les rassemblements autour de seize établissements avant Noël",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/blocage-de-lycees-a-paris-la-prefecture-interdit-les-rassemblements-autour-de-seize-etablissements-avant-noel-12-12-2026-DUZNRFUIJRGLXP5SIPCKDIOESU.php",
+   "published": "2026-12-13T02:57:39+00:00"
+  },
   {
    "city": "paris",
    "title": "Malgré Céline Dion, le tourisme en très léger recul à Paris : la faute aux émeutes ?",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/malgre-celine-dion-le-tourisme-en-tres-leger-recul-a-paris-la-faute-aux-emeutes-10-12-2026-SMLLHHHZ35FMTNG4SMKS723AC4.php",
-   "published": "2026-12-12T11:10:06+00:00"
+   "published": "2026-12-13T02:57:39+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Carpiano, scuole ed edifici pubblici e le certificazioni antincendio? Scadute (anche) da 15 anni",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/carpiano-scuole--edifici-pubblici--certificazioni-antincendio-scadute-tvaxq2aq",
+   "published": "2026-12-13T01:00:00+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-12T20:28:04+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris protesters demand French news channel CNews be taken off air",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
+   "published": "2026-12-12T19:40:31+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Milano, il corteo per l’anniversario di piazza Fontana. Sala: “La memoria è una scelta politica”. Calabresi: “Senza la strage mio padre e Pinelli sarebbero vivi\"",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/corteo-piazza-fontana-live-md849heb",
+   "published": "2026-12-12T14:45:25+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "\"Assalto\" dei centri sociali al gazebo della Lega, tentano di distruggere il banchetto",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/gazebo-lega-scontri-via-peroni.html",
+   "published": "2026-12-12T13:19:01+01:00"
   },
   {
    "city": "paris",
@@ -49,6 +91,13 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/strage-piazza-fontana-studentesse-discorso-anniversario-jwyn559h",
    "published": "2026-12-12T01:00:00+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "En France, des manifestations dans plusieurs villes pour \"débrancher CNews\"",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/fr/france/20261211-en-france-des-manifestations-pour-d%C3%A9brancher-cnews-dans-plusieurs-villes",
+   "published": "2026-12-11T23:35:38+00:00"
   },
   {
    "city": "milano",
@@ -280,27 +329,6 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-un-principe-actif-piquant-et-des-substances-pour-le-diffuser-la-composition-de-la-grenade-lacrymogene-mp7-devoilee_8314992.html#xtor=RSS-3-[lestitres]",
    "published": "2026-12-06T07:00:58+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Quand j’ai vu ma fille boire un pastis, ça m’a fait drôle » : ce que vivent les parents aux premiers verres d’alcool de leurs ados",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/intimites/article/2026/12/05/quand-j-ai-vu-ma-fille-boire-un-pastis-ca-m-a-fait-drole-ce-que-vivent-les-parents-aux-premiers-verres-d-alcool-de-leurs-ados_6818582_6190330.html",
-   "published": "2026-12-05T19:00:09+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Jamais nous n’accepterons » : le collectif Nous vivrons porte plainte contre la CGT au lendemain de la manifestation à Paris",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/jamais-nous-naccepterons-le-collectif-nous-vivrons-porte-plainte-contre-la-cgt-au-lendemain-de-la-manifestation-a-paris-29-11-2026-HBHTS7YHUVGJXCQVQDBIZNR5TE.php",
-   "published": "2026-12-05T13:51:34+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Prima della Scala, presidio Cub ma nessun corteo: disposto piano sicurezza, modificata la viabilità",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/primja-scala-sicurezza-rd2p6bm2",
-   "published": "2026-12-05T12:19:45+00:00"
   }
  ]
 }
