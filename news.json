@@ -1,19 +1,82 @@
 {
- "updatedAt": "2026-12-13T02:57:39+00:00",
+ "updatedAt": "2026-12-13T17:23:50+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Blocage de lycées à Paris : la préfecture interdit les rassemblements autour de seize établissements avant Noël",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/blocage-de-lycees-a-paris-la-prefecture-interdit-les-rassemblements-autour-de-seize-etablissements-avant-noel-12-12-2026-DUZNRFUIJRGLXP5SIPCKDIOESU.php",
-   "published": "2026-12-13T02:57:39+00:00"
+   "published": "2026-12-13T17:23:50+00:00"
   },
   {
    "city": "paris",
    "title": "Malgré Céline Dion, le tourisme en très léger recul à Paris : la faute aux émeutes ?",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/malgre-celine-dion-le-tourisme-en-tres-leger-recul-a-paris-la-faute-aux-emeutes-10-12-2026-SMLLHHHZ35FMTNG4SMKS723AC4.php",
-   "published": "2026-12-13T02:57:39+00:00"
+   "published": "2026-12-13T17:23:50+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Giornata internazionale per i Diritti degli animali, corteo a Milano",
+   "outlet": "ANSA Lombardia",
+   "url": "https://www.ansa.it/lombardia/notizie/2026/12/13/giornata-internazionale-per-i-diritti-degli-animali-corteo-a-milano_fb59772d-457a-4376-bd10-cea499283640.html",
+   "published": "2026-12-13T16:29:04+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris : la préfecture de police interdit «tout rassemblement non déclaré à proximité» de 16 lycées de la capitale",
+   "outlet": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213",
+   "published": "2026-12-13T16:18:48+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html",
+   "published": "2026-12-13T16:05:53+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Artigiano in Fiera 2026, il bilancio è sempre positivo: un milione di presenze 80 Paesi presenti negli stand",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/artigiano-in-fiera-2026-bilancio-positivo-un-milione-presenze-0dede2d4",
+   "published": "2026-12-13T15:31:24+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "Scontro sulla memoria di piazza Fontana. Claudia Pinelli contro Mario Calabresi: \"Non si deve permettere\"",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/politica/piazza-fontana-claudia-pinelli-mario-calabresi-scontro.html",
+   "published": "2026-12-13T11:27:15+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-13T09:40:28+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Strade chiuse al traffico domenica 13 dicembre: corteo e manifestazione",
+   "outlet": "MilanoToday",
+   "url": "https://www.milanotoday.it/attualita/strade-chiuse-traffico-domenica-13-dicembre.html",
+   "published": "2026-12-13T08:19:57+01:00"
+  },
+  {
+   "city": "milano",
+   "title": "Piazza Fontana, Mario Calabresi: “Mio padre vittima postuma. Stragi, l’album di famiglia della destra”",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/calabresi-mio-padre-vittima-postuma-741df0da",
+   "published": "2026-12-13T05:14:12+00:00"
+  },
+  {
+   "city": "milano",
+   "title": "I banchetti solidali dei bimbi. In vendita giocattoli riciclati per dare una mano all’Africa",
+   "outlet": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/i-banchetti-solidali-dei-bimbi-f43952f2",
+   "published": "2026-12-13T04:18:02+00:00"
   },
   {
    "city": "milano",
@@ -287,48 +350,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/protesta-contratto-spettacolo-scala-prima-umstdyqa",
    "published": "2026-12-07T14:20:30+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-06T15:10:20+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Controlli nella movida dei Navigli: identificate 164 persone, setacciato un locale",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/controlli-darsena-navigli-ygpdndys",
-   "published": "2026-12-06T12:40:53+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Il Cpr di via Corelli infiamma la sfida per Milano. Majorino chiede di chiuderlo, Sardone: \"Servono più rimpatri\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/scontro-majorino-sardone-cpr-corelli-dicembre-2026.html",
-   "published": "2026-12-06T12:29:19+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "« Un moment de tension extrême » : en marge des blocus de lycées à Paris Centre, les tensions entre parents et manifestants inquiètent",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/un-moment-de-tension-extreme-en-marge-des-blocus-de-lycees-a-paris-centre-les-tensions-entre-parents-et-manifestants-inquietent-30-11-2026-EV4BNVHEHBG4HBYWMMDIIXACFY.php",
-   "published": "2026-12-06T11:57:40+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
-   "outlet": "France 24",
-   "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
-   "published": "2026-12-06T10:55:31+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "\"Un principe actif piquant et des substances pour le diffuser\" : la composition de la grenade lacrymogène MP7 dévoilée",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-un-principe-actif-piquant-et-des-substances-pour-le-diffuser-la-composition-de-la-grenade-lacrymogene-mp7-devoilee_8314992.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-06T07:00:58+01:00"
   }
  ]
 }
