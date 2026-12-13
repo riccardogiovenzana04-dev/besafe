@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-10T19:05:00+01:00",
+  checkedAt: "2026-12-13T07:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -42,6 +42,8 @@ window.P2P_DATA = {
     ig8dec:   { outlet: "Il Giorno",      title: "La piazza dei contestatori. Cori su carovita e riarmo. E i proPal attaccano Segre", date: "2026-12-08", url: "https://www.ilgiorno.it/milano/cronaca/la-piazza-dei-contestatori-cori-1d39191a" },
     curfnov:  { outlet: "Sortiraparis (city guide)", title: "Paris curfew extended again for Halloween weekend, October 31 and November 1", date: "2026-10-30", url: "https://www.sortiraparis.com/en/news/in-paris/articles/355062-paris-curfew-extended-again-for-halloween-weekend-october-31-and-november-1", weak: true },
     fi1209:   { outlet: "franceinfo",     title: "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray", date: "2026-12-09", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html" },
+    lp1212:   { outlet: "Le Parisien",    title: "Blocage de lycées à Paris : la préfecture interdit les rassemblements autour de seize établissements avant Noël", date: "2026-12-12", url: "https://www.leparisien.fr/paris-75/blocage-de-lycees-a-paris-la-prefecture-interdit-les-rassemblements-autour-de-seize-etablissements-avant-noel-12-12-2026-DUZNRFUIJRGLXP5SIPCKDIOESU.php" },
+    fi1212:   { outlet: "franceinfo",     title: "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte", date: "2026-12-12", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html" },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
 
@@ -132,7 +134,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense", note: "The République / Les Halles night curfew was last confirmed for the night of 1–2 Nov; we found no report of it ending, so check the prefecture before going out late. Le Monde (8 Dec) calls Paris one of the last hotspots of the school movement, “under high tension”. Calls to protest violently on 19 Dec are spreading online. Sat 28 Nov saw clashes near a far-right youth convention (12 arrests)." },
+      status: { level: "watch", label: "Tense", note: "The République / Les Halles night curfew was last confirmed for the night of 1–2 Nov; we found no report of it ending, so check the prefecture before going out late. Le Monde (8 Dec) calls Paris one of the last hotspots of the school movement, “under high tension”. Calls to protest violently on 19 Dec are spreading online. Sat 28 Nov saw clashes near a far-right youth convention (12 arrests). Sat 12 Dec: the prefecture banned gatherings around 16 Paris lycées until Christmas, so expect police and closures near school gates in the morning." },
       lastIncident: "2026-11-28T19:30:00+01:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -196,7 +198,8 @@ window.P2P_DATA = {
         { t: "Thu 3 Dec", phase: "tension", text: "Calls to protest violently on 19 Dec multiply on social media, in the context of the school-blockade movement.", src: ["fi19dec"] },
         { t: "Mon 7 Dec", phase: "tension", text: "Prime Minister Lecornu announces new measures for school and university students (higher-education places, higher grants, lighter timetables). Some student unions say the mobilisation continues.", src: ["fi7dec"] },
         { t: "Tue 8 Dec", phase: "tension", text: "Le Monde describes Paris and Grenoble as the last hotspots of the school movement, “under high tension”.", src: ["lm8dec"] },
-        { t: "Wed 9 Dec", phase: "after", text: "The Education Minister says more than 1,000 pupils have been permanently excluded for violence since the movement began (headline only; article not readable).", src: ["fi1209"] }
+        { t: "Wed 9 Dec", phase: "after", text: "The Education Minister says more than 1,000 pupils have been permanently excluded for violence since the movement began (headline only; article not readable).", src: ["fi1209"] },
+        { t: "Sat 12 Dec", phase: "tension", text: "The police prefecture bans gatherings around sixteen Paris lycées before Christmas. Students say they will keep up the mobilisation after three months. Headlines only; articles not readable, so the school list and exact dates are unconfirmed.", src: ["lp1212", "fi1212"] }
       ]
     }
   },
