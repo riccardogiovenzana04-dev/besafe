@@ -1,26 +1,54 @@
 {
- "updatedAt": "2026-12-15T03:40:18+00:00",
+ "updatedAt": "2026-12-15T23:52:35+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "Pillages du 17 octobre : près de 230 personnes poursuivies, la procureure de Paris s’organise en cas d’une récidive ce week-end",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-pres-de-230-personnes-poursuivies-la-procureure-de-paris-craint-une-recidive-ce-week-end-15-12-2026-I7G2HSJRCRBQHET5LGVFFYZURE.php",
+   "published": "2026-12-15T23:52:35+00:00"
+  },
   {
    "city": "paris",
    "title": "« C’est compliqué d’arrêter les blocus » : quand des lycéens tentent d’imaginer la sortie de crise",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/cest-complique-darreter-les-blocus-quand-des-lyceens-tentent-dimaginer-la-sortie-de-crise-14-12-2026-GY5EQ2BDSBDLVGGNEWA2CBYQI4.php",
-   "published": "2026-12-15T03:40:18+00:00"
+   "published": "2026-12-15T23:52:35+00:00"
   },
   {
    "city": "paris",
    "title": "Blocages de lycées à Paris : la préfecture interdit les rassemblements autour de seize établissements avant Noël",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/blocage-de-lycees-a-paris-la-prefecture-interdit-les-rassemblements-autour-de-seize-etablissements-avant-noel-12-12-2026-DUZNRFUIJRGLXP5SIPCKDIOESU.php",
-   "published": "2026-12-15T03:40:18+00:00"
+   "published": "2026-12-15T23:52:35+00:00"
   },
   {
    "city": "paris",
    "title": "Malgré Céline Dion, le tourisme en très léger recul à Paris : la faute aux émeutes ?",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/malgre-celine-dion-le-tourisme-en-tres-leger-recul-a-paris-la-faute-aux-emeutes-10-12-2026-SMLLHHHZ35FMTNG4SMKS723AC4.php",
-   "published": "2026-12-15T03:40:18+00:00"
+   "published": "2026-12-15T23:52:35+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mobilisation lycéenne : « La liberté de manifester ne saurait s’exercer au détriment du droit d’étudier »",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/15/mobilisation-lyceenne-la-liberte-de-manifester-ne-saurait-s-exercer-au-detriment-du-droit-d-etudier_6821883_3232.html",
+   "published": "2026-12-15T18:00:09+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Pillages du 17 octobre à Paris : « près de 230 personnes » ont été présentées à la justice",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/15/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-a-ce-stade_6821814_3224.html",
+   "published": "2026-12-15T10:49:22+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mouvement lycéen : les conseils de discipline se multiplient et suscitent la controverse, entre « coups de pression » et fermeté",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/15/mouvement-lyceen-coups-de-pression-ou-fermete-les-conseils-de-discipline-se-multiplient-et-suscitent-la-controverse_6821775_3224.html",
+   "published": "2026-12-15T06:00:19+01:00"
   },
   {
    "city": "paris",
@@ -308,34 +336,6 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-voyages-en-car-anti-vie-chere-en-espagne-99-de-nos-clients-viennent-de-france_8298561.html#xtor=RSS-3-[lestitres]",
    "published": "2026-12-09T06:59:42+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-08T20:31:35+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Mouvement lycéen : de Paris à Grenoble, les derniers foyers de mobilisation sous haute tension",
-   "outlet": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html",
-   "published": "2026-12-08T06:00:26+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "La ludoteca dei bimbi imbrattata dai vandali prima dell’apertura",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/la-ludoteca-dei-bimbi-imbrattata-b8d8b974",
-   "published": "2026-12-08T05:22:57+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "La piazza dei contestatori. Cori su carovita e riarmo. E i proPal attaccano Segre",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/la-piazza-dei-contestatori-cori-1d39191a",
-   "published": "2026-12-08T04:19:54+00:00"
   }
  ]
 }
