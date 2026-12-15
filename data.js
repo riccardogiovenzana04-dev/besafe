@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-14T19:10:00+01:00",
+  checkedAt: "2026-12-15T07:10:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -33,6 +33,8 @@ window.P2P_DATA = {
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
     lm13:     { outlet: "Le Monde",      title: "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine", date: "2026-12-13", url: "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html" },
     fig13:    { outlet: "Le Figaro",      title: "Paris : la préfecture de police interdit «tout rassemblement non déclaré à proximité» de 16 lycées de la capitale", date: "2026-12-13", url: "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213" },
+    ouestfr:  { outlet: "Ouest-France", title: "La préfecture de police de Paris interdit « tout rassemblement non déclaré à proximité » de 16 lycées", date: "2026-12-13", url: "https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494" },
+    fi1214:   { outlet: "franceinfo",     title: "Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue", date: "2026-12-14", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/info-radio-france-pillages-du-17-octobre-a-paris-vaste-coup-de-filet-en-cours-plusieurs-suspects-en-garde-a-vue_8329239.html" },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
 
@@ -119,7 +121,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "School protests", note: "The October curfew is no longer reported. The police prefecture has banned undeclared gatherings near 16 Paris high schools for the week of 14 Dec, as blockades continue. Avoid the streets around those schools." },
+      status: { level: "watch", label: "School protests", note: "The October curfew is no longer reported. The police prefecture has banned undeclared gatherings near 16 Paris high schools from Mon 14 to Fri 18 Dec, as blockades continue. Avoid the streets around those schools." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -178,7 +180,8 @@ window.P2P_DATA = {
         { t: "Sun 18", phase: "after", text: "557 still in custody. Macron vows to hold accountable those who “sought to bring down the Republic”.", src: ["f24", "npr"] },
         { t: "Sun 18 · night", phase: "pieces", text: "A second night of clashes and looting in Paris. 350 more arrests on Sunday and overnight.", src: ["lp350", "fi19"] },
         { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
-        { t: "Sun 13 Dec", phase: "tension", text: "Police prefecture bans undeclared gatherings near 16 Paris high schools for the coming week (headline only; the school list and hours were not read).", src: ["lm13", "fig13"] }
+        { t: "Sun 13 Dec", phase: "tension", text: "Police prefecture bans undeclared gatherings near 16 Paris high schools and the adjacent roads, Mon 14 to Fri 18 Dec. The school list and daily hours were not found. Student unions are challenging the ban in court.", src: ["lm13", "fig13", "ouestfr"] },
+        { t: "Mon 14 Dec", phase: "after", text: "Police begin a wide operation against suspects in the 17 Oct looting, with several people in custody. Investigators are working from CCTV and witness videos.", src: ["fi1214"] }
       ]
     }
   },
