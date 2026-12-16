@@ -1,33 +1,47 @@
 {
- "updatedAt": "2026-12-16T11:23:27+00:00",
+ "updatedAt": "2026-12-16T20:23:45+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "\"N'oubliez pas de prendre un sac de courses avec vous\" : au cœur des réseaux qui appellent aux pillages",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/manifestations/n-oubliez-pas-de-prendre-un-sac-de-courses-avec-vous-au-c-ur-des-reseaux-qui-appellent-aux-pillages_8332521.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-16T21:14:16+01:00"
+  },
   {
    "city": "paris",
    "title": "Manifestation du 19 décembre à Paris : un parcours de République à Nation déposé par les Gilets jaunes et les organisations étudiantes",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-un-parcours-de-republique-a-nation-depose-par-les-gilets-jaunes-et-les-organisations-etudiantes-16-12-2026-ESYEXEO56FCODHDV62BUI4ENEM.php",
-   "published": "2026-12-16T11:23:27+00:00"
+   "published": "2026-12-16T20:23:45+00:00"
   },
   {
    "city": "paris",
    "title": "Pillages du 17 octobre : près de 230 personnes poursuivies, la procureure de Paris s’organise en cas d’une récidive ce week-end",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-pres-de-230-personnes-poursuivies-la-procureure-de-paris-craint-une-recidive-ce-week-end-15-12-2026-I7G2HSJRCRBQHET5LGVFFYZURE.php",
-   "published": "2026-12-16T11:23:27+00:00"
+   "published": "2026-12-16T20:23:45+00:00"
   },
   {
    "city": "paris",
    "title": "« C’est compliqué d’arrêter les blocus » : quand des lycéens tentent d’imaginer la sortie de crise",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/societe/cest-complique-darreter-les-blocus-quand-des-lyceens-tentent-dimaginer-la-sortie-de-crise-14-12-2026-GY5EQ2BDSBDLVGGNEWA2CBYQI4.php",
-   "published": "2026-12-16T11:23:27+00:00"
+   "published": "2026-12-16T20:23:45+00:00"
   },
   {
    "city": "paris",
    "title": "Blocages de lycées à Paris : la préfecture interdit les rassemblements autour de seize établissements avant Noël",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/blocage-de-lycees-a-paris-la-prefecture-interdit-les-rassemblements-autour-de-seize-etablissements-avant-noel-12-12-2026-DUZNRFUIJRGLXP5SIPCKDIOESU.php",
-   "published": "2026-12-16T11:23:27+00:00"
+   "published": "2026-12-16T20:23:45+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Guerre en Ukraine : Zelensky sollicite le soutien européen pour renforcer la défense du pays",
+   "outlet": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-zelensky-sollicite-le-soutien-europ%C3%A9en-pour-renforcer-la-d%C3%A9fense-du-pays",
+   "published": "2026-12-16T13:49:42+00:00"
   },
   {
    "city": "paris",
@@ -329,48 +343,6 @@
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/salone-mobile-valore-oro-design-255-milioni-spesa-turistica-t70pu7w4",
    "published": "2026-12-10T01:00:00+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Olimpiadi, al Comune restano 68 milioni. La sfida su come spenderli: in pole c'è il Saini. Ma è scontro",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/olimpiadi-tesoretto-saini.html",
-   "published": "2026-12-09T19:51:50+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-en-raison-d-actes-de-violences-depuis-le-debut-du-mouvement-lyceen-selon-edouard-geffray_8322033.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-09T17:37:57+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
-   "outlet": "France 24",
-   "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
-   "published": "2026-12-09T17:05:41+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Macron rekindles France’s 80-year love affair with nuclear power",
-   "outlet": "France 24 (EN)",
-   "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
-   "published": "2026-12-09T16:10:54+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "“Milano sempre più fuori controllo”. “Non strumentalizziamo una tragedia”. La morte del 16enne accoltellato riaccende lo scontro politico",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/politica/16enne-ucciso-coltellate-sicurezza-u0v577uf",
-   "published": "2026-12-09T13:38:20+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Riccardo Argint ucciso, scontro politico sulla sicurezza. La Lega: \"Servono più militari\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/riccardo-argint-ucciso-scontro-politico-sulla-sicurezza-la-lega-servono-piu-militari.html",
-   "published": "2026-12-09T13:03:02+01:00"
   }
  ]
 }
