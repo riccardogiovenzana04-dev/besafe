@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-17T19:15:00+01:00",
+  checkedAt: "2026-12-18T19:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -31,6 +31,8 @@ window.P2P_DATA = {
     fi19:     { outlet: "franceinfo",     title: "Des couvre-feux partiels mis en place lundi soir à Paris, Lyon, Lille et Nice", date: "2026-10-19", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/des-couvre-feux-partiels-mis-en-place-a-paris-lyon-lille-et-nice_8244511.html" },
     lp350:    { outlet: "Le Parisien",    title: "Violences à Paris : 350 interpellations à Paris dimanche et dans la nuit", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-350-interpellations-a-paris-dimanche-et-dans-la-nuit-des-deferements-attendus-ce-lundi-19-10-2026-FBOFK535CNFHHDZR57C23BFEW4.php" },
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
+    lm18:     { outlet: "Le Monde",      title: "Manifestation du 19 décembre : un dispositif policier massif déployé pour un samedi à « haut risque »", date: "2026-12-18", url: "https://www.lemonde.fr/societe/article/2026/12/18/mobilisation-du-19-decembre-laurent-nunez-deploie-un-dispositif-policier-massif-pour-un-samedi-a-haut-risque_6822770_3224.html" },
+    ig17:     { outlet: "Il Giorno",     title: "I 500 parà resteranno a Milano fino al 31 dicembre 2027", date: "2026-12-17", url: "https://www.ilgiorno.it/milano/politica/militari-para-kl6d0og5" },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true },
     lmban:    { outlet: "Le Monde",       title: "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine", date: "2026-12-13", url: "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html" },
     figban:   { outlet: "Le Figaro",      title: "Paris : la préfecture de police interdit «tout rassemblement non déclaré à proximité» de 16 lycées de la capitale", date: "2026-12-13", url: "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213" },
@@ -45,7 +47,7 @@ window.P2P_DATA = {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "watch", label: "Tense", note: "Mon 19 Oct: pushing and insults at a rally in Piazza Duomo, heavy police checks in the square. Luxury boutiques on Via Montenapoleone stayed shut. The mayor expects more trouble, so avoid the centre in the evening." },
+      status: { level: "calm", label: "Calm", note: "No new clashes or looting in the news since Mon 19 Oct. About 500 paratroopers stay deployed in Milan until 31 Dec 2027, so expect a visible military presence in the centre." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -117,7 +119,8 @@ window.P2P_DATA = {
         { t: "Sun 18 · 17:07", phase: "pieces", text: "Hundreds of youths in black return to Piazza Duomo in small groups. Experts call it “mini-blitz” tactics: fast hits where police aren't.", src: ["sky"] },
         { t: "Sun 18 · evening", phase: "pieces", text: "Carrefour in Via Torino, Decathlon in Piazza Castello and shops in Via Orefici and Via Dante are hit. Groups spread to Moscova and Corso Garibaldi.", src: ["ilpost", "sky"] },
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
-        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] }
+        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
+        { t: "Thu 17 Dec", phase: "after", text: "Il Giorno reports that the 500 paratroopers deployed in Milan after the disorder will stay until 31 December 2027 (headline only).", src: ["ig17"] }
       ]
     },
 
@@ -189,7 +192,8 @@ window.P2P_DATA = {
         { t: "Sun 13 Dec", phase: "tension", text: "The Paris police prefecture bans any undeclared gathering near 16 high schools, from Mon 14 to Fri 18 Dec. The student union Unef has said it will challenge the order.", src: ["lmban", "figban"] },
         { t: "Tue 15 Dec", phase: "after", text: "Le Monde reports nearly 230 people presented to justice so far over the 17 Oct looting in Paris.", src: ["lm230"] },
         { t: "Wed 16 Dec", phase: "tension", text: "A march from République to Nation is planned for Sat 19 Dec. Interior Minister Laurent Nuñez warns of a “high risk” Saturday.", src: ["lp19d", "fignunez"] },
-        { t: "Thu 17 Dec", phase: "tension", text: "The prefecture bans the République–Nation route and proposes a static rally at Cours de Vincennes. 70,000 police and gendarmes are to be mobilised across France (Le Monde headline).", src: ["lm1219", "fig1219"] }
+        { t: "Thu 17 Dec", phase: "tension", text: "The prefecture bans the République–Nation route and proposes a static rally at Cours de Vincennes. 70,000 police and gendarmes are to be mobilised across France (Le Monde headline).", src: ["lm1219", "fig1219"] },
+        { t: "Fri 18 Dec", phase: "tension", text: "Le Monde reports a massive police deployment for Saturday, which it calls “high risk” (headline only).", src: ["lm18"] }
       ]
     }
   },
