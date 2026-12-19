@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-19T07:05:00+01:00",
+  checkedAt: "2026-12-19T19:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -43,7 +43,9 @@ window.P2P_DATA = {
     lmjust:   { outlet: "Le Monde",       title: "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension", date: "2026-12-18", url: "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html" },
     lmce:     { outlet: "Le Monde",       title: "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de seize lycées parisiens", date: "2026-12-18", url: "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html" },
     fig18:    { outlet: "Le Figaro",      title: "Manifestations du 19 décembre : «Nous serons absolument intraitables», met en garde Laurent Nuñez", date: "2026-12-18", url: "https://www.lefigaro.fr/actualite-france/manifestation-du-19-decembre-70-000-forces-de-l-ordre-deployees-en-france-nous-serons-absolument-intraitables-met-en-garde-laurent-nunez-20261218" },
-    fignunez: { outlet: "Le Figaro",      title: "Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque»", date: "2026-12-16", url: "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216" }
+    fignunez: { outlet: "Le Figaro",      title: "Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque»", date: "2026-12-16", url: "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216" },
+    fi1219:   { outlet: "franceinfo",     title: "Mobilisation du 19 décembre : le ministère de l'Intérieur dénombre 3 600 manifestants en France à 14 heures, dont 600 à Paris", date: "2026-12-19", url: "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html" },
+    f24live:  { outlet: "France 24",      title: "En direct : des contrôles de police massifs à République, un rassemblement dispersé à Montmartre", date: "2026-12-19", url: "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre" }
   },
 
   cities: {
@@ -130,7 +132,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, Sat 19 Dec", note: "The Interior Minister calls Saturday 19 Dec “high risk”. The République–Nation march route is banned, and on Fri 18 Dec the courts upheld the ban. The prefecture proposes a static rally at Cours de Vincennes instead. Avoid République, Nation and the shopping streets nearby on Saturday. The October curfew is not mentioned in recent reports." },
+      status: { level: "watch", label: "Tense, Sat 19 Dec", note: "Sat 19 Dec: by 14:00 the Interior Ministry counted 600 demonstrators in Paris (3,600 in France), far fewer than in October, with massive police checks at République and a rally dispersed in Montmartre. The Interior Minister calls the day “high risk”. The République–Nation march route is banned, and on Fri 18 Dec the courts upheld the ban. The prefecture proposes a static rally at Cours de Vincennes instead. Avoid République, Nation and the shopping streets nearby on Saturday. The October curfew is not mentioned in recent reports." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -197,7 +199,8 @@ window.P2P_DATA = {
         { t: "Wed 16 Dec", phase: "tension", text: "A march from République to Nation is planned for Sat 19 Dec. Interior Minister Laurent Nuñez warns of a “high risk” Saturday.", src: ["lp19d", "fignunez"] },
         { t: "Thu 17 Dec", phase: "tension", text: "The prefecture bans the République–Nation route and proposes a static rally at Cours de Vincennes. 70,000 police and gendarmes are to be mobilised across France (Le Monde headline).", src: ["lm1219", "fig1219"] },
         { t: "Fri 18 Dec", phase: "tension", text: "Le Monde reports a massive police deployment for Saturday, which it calls “high risk” (headline only).", src: ["lm18"] },
-        { t: "Fri 18 Dec", phase: "tension", text: "Le Monde: the courts confirm the ban on the République–Nation march. Separately, the Conseil d’État restores, for one day, the ban on gatherings around 16 Paris high schools, overturning the Paris administrative court. Interior Minister Nuñez says police will be “absolutely uncompromising” (headlines only).", src: ["lmjust", "lmce", "fig18"] }
+        { t: "Fri 18 Dec", phase: "tension", text: "Le Monde: the courts confirm the ban on the République–Nation march. Separately, the Conseil d’État restores, for one day, the ban on gatherings around 16 Paris high schools, overturning the Paris administrative court. Interior Minister Nuñez says police will be “absolutely uncompromising” (headlines only).", src: ["lmjust", "lmce", "fig18"] },
+        { t: "Sat 19 Dec · 14:00", phase: "tension", text: "The Interior Ministry counts 3,600 demonstrators in France at 14:00, 600 of them in Paris. France 24's live blog reports massive police checks at République and a rally dispersed in Montmartre (headlines only; no arrests or damage figures seen).", src: ["fi1219", "f24live"] }
       ]
     }
   },
