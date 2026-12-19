@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-18T19:05:00+01:00",
+  checkedAt: "2026-12-19T07:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -40,6 +40,9 @@ window.P2P_DATA = {
     lp19d:    { outlet: "Le Parisien",    title: "Manifestation du 19 décembre à Paris : un parcours de République à Nation déposé par les Gilets jaunes et les organisations étudiantes", date: "2026-12-16", url: "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-un-parcours-de-republique-a-nation-depose-par-les-gilets-jaunes-et-les-organisations-etudiantes-16-12-2026-ESYEXEO56FCODHDV62BUI4ENEM.php" },
     lm1219:   { outlet: "Le Monde",       title: "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays", date: "2026-12-17", url: "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html" },
     fig1219:  { outlet: "Le Figaro",      title: "Mobilisation du 19 décembre : le parcours République-Nation interdit, la préfecture propose un rassemblement statique cours de Vincennes", date: "2026-12-17", url: "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-la-prefecture-propose-un-rassemblement-statique-20261217" },
+    lmjust:   { outlet: "Le Monde",       title: "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension", date: "2026-12-18", url: "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html" },
+    lmce:     { outlet: "Le Monde",       title: "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de seize lycées parisiens", date: "2026-12-18", url: "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html" },
+    fig18:    { outlet: "Le Figaro",      title: "Manifestations du 19 décembre : «Nous serons absolument intraitables», met en garde Laurent Nuñez", date: "2026-12-18", url: "https://www.lefigaro.fr/actualite-france/manifestation-du-19-decembre-70-000-forces-de-l-ordre-deployees-en-france-nous-serons-absolument-intraitables-met-en-garde-laurent-nunez-20261218" },
     fignunez: { outlet: "Le Figaro",      title: "Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque»", date: "2026-12-16", url: "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216" }
   },
 
@@ -127,7 +130,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, Sat 19 Dec", note: "The Interior Minister calls Saturday 19 Dec “high risk”; the République–Nation march route is banned and the prefecture proposes a static rally at Cours de Vincennes instead. Avoid République, Nation and the shopping streets nearby that day. Gatherings are banned near 16 schools until Fri 18 Dec. The October curfew is not mentioned in recent reports." },
+      status: { level: "watch", label: "Tense, Sat 19 Dec", note: "The Interior Minister calls Saturday 19 Dec “high risk”. The République–Nation march route is banned, and on Fri 18 Dec the courts upheld the ban. The prefecture proposes a static rally at Cours de Vincennes instead. Avoid République, Nation and the shopping streets nearby on Saturday. The October curfew is not mentioned in recent reports." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -155,7 +158,7 @@ window.P2P_DATA = {
         { name: "Le Marais · Paris Centre", kind: "circle", at: [48.8592, 2.3590], r: 520, sev: 2, days: "Sat 17", what: "AFP says the Paris Centre sector was “hit twice” by rioters. A law-firm blog says dozens of shops were looted in the Marais.", src: ["afp", "kohen"] },
         { name: "Champs-Élysées and side streets", kind: "line", path: [[48.8738, 2.2950], [48.8710, 2.3010], [48.8686, 2.3075], [48.8660, 2.3125]], sev: 1, days: "Sat 17", what: "Shops looted, according to a single low-reliability source. Not confirmed by the major outlets we checked.", src: ["kohen"], weak: true }
 ,
-        { name: "Place de la République → Place de la Nation (banned route)", kind: "line", path: [[48.8674, 2.3636], [48.8483, 2.3959]], sev: 1, days: "Sat 19 Dec", what: "Route filed by the Gilets jaunes and student organisations for the 19 Dec march, now banned by the prefecture (Le Monde, Le Figaro headlines). The line only joins the two squares; the exact streets were not seen.", src: ["lm1219", "fig1219", "lp19d"] },
+        { name: "Place de la République → Place de la Nation (banned route)", kind: "line", path: [[48.8674, 2.3636], [48.8483, 2.3959]], sev: 1, days: "Sat 19 Dec", what: "Route filed by the Gilets jaunes and student organisations for the 19 Dec march, banned by the prefecture, and the ban was upheld by the courts on 18 Dec (Le Monde, Le Figaro headlines). The line only joins the two squares; the exact streets were not seen.", src: ["lm1219", "fig1219", "lp19d", "lmjust"] },
         { name: "Cours de Vincennes (proposed static rally)", kind: "circle", at: [48.8465, 2.4030], r: 220, sev: 1, days: "Sat 19 Dec", what: "Prefecture's proposed place for a standing rally instead of a march. Position approximate: the exact stretch was not seen.", src: ["fig1219"] }
       ],
 
@@ -193,7 +196,8 @@ window.P2P_DATA = {
         { t: "Tue 15 Dec", phase: "after", text: "Le Monde reports nearly 230 people presented to justice so far over the 17 Oct looting in Paris.", src: ["lm230"] },
         { t: "Wed 16 Dec", phase: "tension", text: "A march from République to Nation is planned for Sat 19 Dec. Interior Minister Laurent Nuñez warns of a “high risk” Saturday.", src: ["lp19d", "fignunez"] },
         { t: "Thu 17 Dec", phase: "tension", text: "The prefecture bans the République–Nation route and proposes a static rally at Cours de Vincennes. 70,000 police and gendarmes are to be mobilised across France (Le Monde headline).", src: ["lm1219", "fig1219"] },
-        { t: "Fri 18 Dec", phase: "tension", text: "Le Monde reports a massive police deployment for Saturday, which it calls “high risk” (headline only).", src: ["lm18"] }
+        { t: "Fri 18 Dec", phase: "tension", text: "Le Monde reports a massive police deployment for Saturday, which it calls “high risk” (headline only).", src: ["lm18"] },
+        { t: "Fri 18 Dec", phase: "tension", text: "Le Monde: the courts confirm the ban on the République–Nation march. Separately, the Conseil d’État restores, for one day, the ban on gatherings around 16 Paris high schools, overturning the Paris administrative court. Interior Minister Nuñez says police will be “absolutely uncompromising” (headlines only).", src: ["lmjust", "lmce", "fig18"] }
       ]
     }
   },
