@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-19T19:05:00+01:00",
+  checkedAt: "2026-12-20T07:10:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -45,6 +45,12 @@ window.P2P_DATA = {
     fig18:    { outlet: "Le Figaro",      title: "Manifestations du 19 décembre : «Nous serons absolument intraitables», met en garde Laurent Nuñez", date: "2026-12-18", url: "https://www.lefigaro.fr/actualite-france/manifestation-du-19-decembre-70-000-forces-de-l-ordre-deployees-en-france-nous-serons-absolument-intraitables-met-en-garde-laurent-nunez-20261218" },
     fignunez: { outlet: "Le Figaro",      title: "Appels à manifester du 19 décembre : Laurent Nuñez met en garde contre un samedi «à haut risque»", date: "2026-12-16", url: "https://www.lefigaro.fr/politique/appels-a-manifester-du-19-decembre-laurent-nunez-pointe-un-samedi-a-haut-risque-20261216" },
     fi1219:   { outlet: "franceinfo",     title: "Mobilisation du 19 décembre : le ministère de l'Intérieur dénombre 3 600 manifestants en France à 14 heures, dont 600 à Paris", date: "2026-12-19", url: "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html" },
+    fig1220:  { outlet: "Le Figaro",      title: "Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez", date: "2026-12-20", url: "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219" },
+    fi1219b:  { outlet: "franceinfo",     title: "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant", date: "2026-12-19", url: "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html" },
+    fi1219c:  { outlet: "franceinfo",     title: "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"", date: "2026-12-19", url: "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html" },
+    ajtear:   { outlet: "Al Jazeera",     title: "Police fire tear gas as anti-government protests sweep France", date: "2026-12-19", url: "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france" },
+    ansa1219: { outlet: "ANSA",           title: "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano", date: "2026-12-19", url: "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html" },
+    ig1219:   { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
     f24live:  { outlet: "France 24",      title: "En direct : des contrôles de police massifs à République, un rassemblement dispersé à Montmartre", date: "2026-12-19", url: "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre" }
   },
 
@@ -52,7 +58,7 @@ window.P2P_DATA = {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "calm", label: "Calm", note: "No new clashes or looting in the news since Mon 19 Oct. About 500 paratroopers stay deployed in Milan until 31 Dec 2027, so expect a visible military presence in the centre." },
+      status: { level: "calm", label: "Calm", note: "No clashes or looting reported since Mon 19 Oct. On Sat 19 Dec about 100 people held a cost-of-living rally at the Arco della Pace, with armoured vehicles and water cannons on hand in Piazza Sempione; no trouble was reported in the headlines. About 500 paratroopers stay in Milan until 31 Dec 2027, so expect a visible military presence." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -125,14 +131,15 @@ window.P2P_DATA = {
         { t: "Sun 18 · evening", phase: "pieces", text: "Carrefour in Via Torino, Decathlon in Piazza Castello and shops in Via Orefici and Via Dante are hit. Groups spread to Moscova and Corso Garibaldi.", src: ["ilpost", "sky"] },
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
         { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
-        { t: "Thu 17 Dec", phase: "after", text: "Il Giorno reports that the 500 paratroopers deployed in Milan after the disorder will stay until 31 December 2027 (headline only).", src: ["ig17"] }
+        { t: "Thu 17 Dec", phase: "after", text: "Il Giorno reports that the 500 paratroopers deployed in Milan after the disorder will stay until 31 December 2027 (headline only).", src: ["ig17"] },
+        { t: "Sat 19 Dec", phase: "peace", text: "About 100 people gather at the Arco della Pace against the cost of living. Il Giorno reports armoured vehicles and water cannons in Piazza Sempione; no incidents appear in the headlines (ANSA and Il Giorno headlines only).", src: ["ansa1219", "ig1219"] }
       ]
     },
 
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, Sat 19 Dec", note: "Sat 19 Dec: by 14:00 the Interior Ministry counted 600 demonstrators in Paris (3,600 in France), far fewer than in October, with massive police checks at République and a rally dispersed in Montmartre. The Interior Minister calls the day “high risk”. The République–Nation march route is banned, and on Fri 18 Dec the courts upheld the ban. The prefecture proposes a static rally at Cours de Vincennes instead. Avoid République, Nation and the shopping streets nearby on Saturday. The October curfew is not mentioned in recent reports." },
+      status: { level: "watch", label: "Tense, easing", note: "Sat 19 Dec: far smaller than 17 Oct. The police count 73,000 marchers in all of France (a student union says 100,000), with 662 arrests nationwide. Paris had massive checks at République and a rally dispersed in Montmartre; the République–Nation march stayed banned. Interior Minister Nuñez says it was “extremely complicated” but the policing worked. No curfew or looting reported in Paris. Expect heavy police and city-centre protest bans around any new call; the casseurs-payeurs bill goes to the Assembly in February." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -200,7 +207,8 @@ window.P2P_DATA = {
         { t: "Thu 17 Dec", phase: "tension", text: "The prefecture bans the République–Nation route and proposes a static rally at Cours de Vincennes. 70,000 police and gendarmes are to be mobilised across France (Le Monde headline).", src: ["lm1219", "fig1219"] },
         { t: "Fri 18 Dec", phase: "tension", text: "Le Monde reports a massive police deployment for Saturday, which it calls “high risk” (headline only).", src: ["lm18"] },
         { t: "Fri 18 Dec", phase: "tension", text: "Le Monde: the courts confirm the ban on the République–Nation march. Separately, the Conseil d’État restores, for one day, the ban on gatherings around 16 Paris high schools, overturning the Paris administrative court. Interior Minister Nuñez says police will be “absolutely uncompromising” (headlines only).", src: ["lmjust", "lmce", "fig18"] },
-        { t: "Sat 19 Dec · 14:00", phase: "tension", text: "The Interior Ministry counts 3,600 demonstrators in France at 14:00, 600 of them in Paris. France 24's live blog reports massive police checks at République and a rally dispersed in Montmartre (headlines only; no arrests or damage figures seen).", src: ["fi1219", "f24live"] }
+        { t: "Sat 19 Dec · 14:00", phase: "tension", text: "The Interior Ministry counts 3,600 demonstrators in France at 14:00, 600 of them in Paris. France 24's live blog reports massive police checks at République and a rally dispersed in Montmartre (headlines only; no arrests or damage figures seen).", src: ["fi1219", "f24live"] },
+        { t: "Sat 19 Dec · evening", phase: "after", text: "Police count 73,000 demonstrators in France (a student union says 100,000). Le Figaro headline: 662 arrests nationwide (no Paris figure seen), and Nuñez says “the situation is under control”. Al Jazeera reports tear gas fired as protests spread across France.", src: ["fi1219b", "fig1220", "fi1219c", "ajtear"] }
       ]
     }
   },
