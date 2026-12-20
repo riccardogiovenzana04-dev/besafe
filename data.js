@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-20T07:10:00+01:00",
+  checkedAt: "2026-12-20T19:10:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -51,6 +51,9 @@ window.P2P_DATA = {
     ajtear:   { outlet: "Al Jazeera",     title: "Police fire tear gas as anti-government protests sweep France", date: "2026-12-19", url: "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france" },
     ansa1219: { outlet: "ANSA",           title: "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano", date: "2026-12-19", url: "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html" },
     ig1219:   { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
+    fi1220crs: { outlet: "franceinfo",    title: "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale", date: "2026-12-20", url: "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html" },
+    lm1220crs: { outlet: "Le Monde",       title: "Manifestations du 19 décembre : l’unité CRS 8, spécialisée dans les violences urbaines, déployée à Paris dimanche", date: "2026-12-20", url: "https://www.lemonde.fr/politique/article/2026/12/20/manifestations-du-19-decembre-l-unite-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-dimanche_6823747_823448.html" },
+    lp1220halles: { outlet: "Le Parisien", title: "Mobilisation à Paris : les Halles sous surveillance ce dimanche, la CRS 8 attendue face au risque de pillages", date: "2026-12-20", url: "https://www.leparisien.fr/paris-75/mobilisation-a-paris-les-halles-sous-surveillance-ce-dimanche-la-crs-8-attendue-face-au-risque-de-pillages-20-12-2026-2ZA52YDBGBG7VFGT25QMMI2IAI.php" },
     f24live:  { outlet: "France 24",      title: "En direct : des contrôles de police massifs à République, un rassemblement dispersé à Montmartre", date: "2026-12-19", url: "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre" }
   },
 
@@ -139,7 +142,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, easing", note: "Sat 19 Dec: far smaller than 17 Oct. The police count 73,000 marchers in all of France (a student union says 100,000), with 662 arrests nationwide. Paris had massive checks at République and a rally dispersed in Montmartre; the République–Nation march stayed banned. Interior Minister Nuñez says it was “extremely complicated” but the policing worked. No curfew or looting reported in Paris. Expect heavy police and city-centre protest bans around any new call; the casseurs-payeurs bill goes to the Assembly in February." },
+      status: { level: "watch", label: "Tense, easing", note: "Sat 19 Dec: far smaller than 17 Oct. The police count 73,000 marchers in all of France (a student union says 100,000), with 662 arrests nationwide. Paris had massive checks at République and a rally dispersed in Montmartre; the République–Nation march stayed banned. Interior Minister Nuñez says it was “extremely complicated” but the policing worked. No curfew or looting reported in Paris. On Sun 20 Dec the CRS 8 riot unit is deployed in Paris and Les Halles is under police watch because of a looting risk (headlines only; no incident reported). Expect heavy police and city-centre protest bans around any new call; the casseurs-payeurs bill goes to the Assembly in February." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -208,7 +211,8 @@ window.P2P_DATA = {
         { t: "Fri 18 Dec", phase: "tension", text: "Le Monde reports a massive police deployment for Saturday, which it calls “high risk” (headline only).", src: ["lm18"] },
         { t: "Fri 18 Dec", phase: "tension", text: "Le Monde: the courts confirm the ban on the République–Nation march. Separately, the Conseil d’État restores, for one day, the ban on gatherings around 16 Paris high schools, overturning the Paris administrative court. Interior Minister Nuñez says police will be “absolutely uncompromising” (headlines only).", src: ["lmjust", "lmce", "fig18"] },
         { t: "Sat 19 Dec · 14:00", phase: "tension", text: "The Interior Ministry counts 3,600 demonstrators in France at 14:00, 600 of them in Paris. France 24's live blog reports massive police checks at République and a rally dispersed in Montmartre (headlines only; no arrests or damage figures seen).", src: ["fi1219", "f24live"] },
-        { t: "Sat 19 Dec · evening", phase: "after", text: "Police count 73,000 demonstrators in France (a student union says 100,000). Le Figaro headline: 662 arrests nationwide (no Paris figure seen), and Nuñez says “the situation is under control”. Al Jazeera reports tear gas fired as protests spread across France.", src: ["fi1219b", "fig1220", "fi1219c", "ajtear"] }
+        { t: "Sat 19 Dec · evening", phase: "after", text: "Police count 73,000 demonstrators in France (a student union says 100,000). Le Figaro headline: 662 arrests nationwide (no Paris figure seen), and Nuñez says “the situation is under control”. Al Jazeera reports tear gas fired as protests spread across France.", src: ["fi1219b", "fig1220", "fi1219c", "ajtear"] },
+        { t: "Sun 20 Dec", phase: "tension", text: "The CRS 8, a police unit specialised in urban violence, is deployed in Paris, and Le Parisien says Les Halles is under surveillance because of a risk of looting. No incident was reported in these headlines (headlines only; articles could not be opened).", src: ["fi1220crs", "lm1220crs", "lp1220halles"] }
       ]
     }
   },
