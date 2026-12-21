@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-10-19T22:15:00+02:00",
+  checkedAt: "2026-12-16T19:10:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -31,6 +31,14 @@ window.P2P_DATA = {
     fi19:     { outlet: "franceinfo",     title: "Des couvre-feux partiels mis en place lundi soir à Paris, Lyon, Lille et Nice", date: "2026-10-19", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/des-couvre-feux-partiels-mis-en-place-a-paris-lyon-lille-et-nice_8244511.html" },
     lp350:    { outlet: "Le Parisien",    title: "Violences à Paris : 350 interpellations à Paris dimanche et dans la nuit", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-350-interpellations-a-paris-dimanche-et-dans-la-nuit-des-deferements-attendus-ce-lundi-19-10-2026-FBOFK535CNFHHDZR57C23BFEW4.php" },
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
+    lm13:     { outlet: "Le Monde",      title: "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine", date: "2026-12-13", url: "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html" },
+    fig13:    { outlet: "Le Figaro",      title: "Paris : la préfecture de police interdit «tout rassemblement non déclaré à proximité» de 16 lycées de la capitale", date: "2026-12-13", url: "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213" },
+    ouestfr:  { outlet: "Ouest-France", title: "La préfecture de police de Paris interdit « tout rassemblement non déclaré à proximité » de 16 lycées", date: "2026-12-13", url: "https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494" },
+    lm15:     { outlet: "Le Monde",      title: "Pillages du 17 octobre à Paris : « près de 230 personnes » ont été présentées à la justice", date: "2026-12-15", url: "https://www.lemonde.fr/societe/article/2026/12/15/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-a-ce-stade_6821814_3224.html" },
+    lp15:     { outlet: "Le Parisien",    title: "Pillages du 17 octobre : près de 230 personnes poursuivies, la procureure de Paris s’organise en cas d’une récidive ce week-end", date: "2026-12-15", url: "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-pres-de-230-personnes-poursuivies-la-procureure-de-paris-craint-une-recidive-ce-week-end-15-12-2026-I7G2HSJRCRBQHET5LGVFFYZURE.php" },
+    fi1214:   { outlet: "franceinfo",     title: "Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue", date: "2026-12-14", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/info-radio-france-pillages-du-17-octobre-a-paris-vaste-coup-de-filet-en-cours-plusieurs-suspects-en-garde-a-vue_8329239.html" },
+    lm19:     { outlet: "Le Monde",      title: "Manifestation du 19 décembre : la CGT a déclaré un parcours le 19 décembre à Paris, mais n'a pas décidé si elle défilera", date: "2026-12-16", url: "https://www.lemonde.fr/societe/article/2026/12/16/manifestation-du-19-decembre-la-cgt-de-paris-a-declare-un-parcours-de-manifestation-entre-la-place-de-la-republique-et-de-la-nation_6822171_3224.html" },
+    lp19:     { outlet: "Le Parisien",   title: "Manifestation du 19 décembre à Paris : un parcours de République à Nation déposé par les Gilets jaunes et les organisations étudiantes", date: "2026-12-16", url: "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-un-parcours-de-republique-a-nation-depose-par-les-gilets-jaunes-et-les-organisations-etudiantes-16-12-2026-ESYEXEO56FCODHDV62BUI4ENEM.php" },
     kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
   },
 
@@ -38,7 +46,7 @@ window.P2P_DATA = {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "watch", label: "Tense", note: "Mon 19 Oct: pushing and insults at a rally in Piazza Duomo, heavy police checks in the square. Luxury boutiques on Via Montenapoleone stayed shut. The mayor expects more trouble, so avoid the centre in the evening." },
+      status: { level: "watch", label: "Quieter", note: "No new looting found since October. Last checked 14 Dec: marches on 12–13 Dec (Piazza Fontana anniversary) and road closures, with no violence confirmed by the outlets we could read." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -117,7 +125,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "active", label: "Curfew tonight", note: "Mon 19 Oct, 23:00–06:00: curfew for everyone around Place de la République and Les Halles (residents, workers, shopkeepers and emergency services exempt). Protests banned in several sectors from 20:00. New clashes and looting hit Paris on Sunday night." },
+      status: { level: "watch", label: "School protests", note: "The October curfew is no longer reported. The police prefecture has banned undeclared gatherings near 16 Paris high schools from Mon 14 to Fri 18 Dec, as blockades continue. Avoid the streets around those schools. A march from Place de la République to Place de la Nation is planned for Sat 19 Dec, so avoid that route then." },
       lastIncident: "2026-10-19T02:00:00+02:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -175,7 +183,11 @@ window.P2P_DATA = {
         { t: "Sat 17 · night", phase: "after", text: "855 arrested in the Paris region. 13 officers and 2 firefighters injured.", src: ["ap"] },
         { t: "Sun 18", phase: "after", text: "557 still in custody. Macron vows to hold accountable those who “sought to bring down the Republic”.", src: ["f24", "npr"] },
         { t: "Sun 18 · night", phase: "pieces", text: "A second night of clashes and looting in Paris. 350 more arrests on Sunday and overnight.", src: ["lp350", "fi19"] },
-        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] }
+        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
+        { t: "Sun 13 Dec", phase: "tension", text: "Police prefecture bans undeclared gatherings near 16 Paris high schools and the adjacent roads, Mon 14 to Fri 18 Dec. The school list and daily hours were not found. Student unions are challenging the ban in court.", src: ["lm13", "fig13", "ouestfr"] },
+        { t: "Mon 14 Dec", phase: "after", text: "Police begin a wide operation against suspects in the 17 Oct looting, with several people in custody. Investigators are working from CCTV and witness videos.", src: ["fi1214"] },
+        { t: "Tue 15 Dec", phase: "after", text: "Le Monde reports “nearly 230 people” presented to the courts so far over the 17 Oct looting. Le Parisien says the Paris prosecutor is preparing for possible new trouble this coming weekend (19–20 Dec). Places and hours have not been published.", src: ["lm15", "lp15"] },
+        { t: "Sat 19 Dec · planned", phase: "tension", text: "A march route from Place de la République to Place de la Nation has been filed with the authorities (Gilets jaunes and student organisations; the CGT has filed a route too but has not decided whether to march). Expected size and hours were not published.", src: ["lm19", "lp19"] }
       ]
     }
   },
