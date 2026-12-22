@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-10-19T22:15:00+02:00",
+  checkedAt: "2026-12-22T07:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -31,14 +31,23 @@ window.P2P_DATA = {
     fi19:     { outlet: "franceinfo",     title: "Des couvre-feux partiels mis en place lundi soir à Paris, Lyon, Lille et Nice", date: "2026-10-19", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/des-couvre-feux-partiels-mis-en-place-a-paris-lyon-lille-et-nice_8244511.html" },
     lp350:    { outlet: "Le Parisien",    title: "Violences à Paris : 350 interpellations à Paris dimanche et dans la nuit", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-350-interpellations-a-paris-dimanche-et-dans-la-nuit-des-deferements-attendus-ce-lundi-19-10-2026-FBOFK535CNFHHDZR57C23BFEW4.php" },
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
-    kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
+    kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true },
+    fig19d:   { outlet: "Le Figaro",      title: "Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez", date: "2026-12-20", url: "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219" },
+    fr3d19:   { outlet: "France 3 Paris Île-de-France", title: "Manifestation du 19 décembre à Paris : 5 500 personnes ont manifesté à Paris mais « aucun incident majeur », 44 interpellations et 7 000 contrôles", date: "2026-12-19", url: "https://france3-regions.franceinfo.fr/paris-ile-de-france/direct-manifestation-du-19-decembre-a-paris-suivez-les-evenements-minute-par-minute-de-cette-journee-classee-a-haut-risque-3468536.html" },
+    ici183:   { outlet: "ICI (France Bleu)", title: "Mobilisation du 19 décembre : 183 personnes interpellées dans l'agglomération parisienne", date: "2026-12-19", url: "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-du-19-decembre-183-personnes-interpellees-dans-l-agglomeration-parisienne-9809020" },
+    lpcrs8:   { outlet: "Le Parisien",    title: "Mobilisation à Paris : les Halles sous surveillance ce dimanche, la CRS 8 attendue face au risque de pillages", date: "2026-12-20", url: "https://www.leparisien.fr/paris-75/mobilisation-a-paris-les-halles-sous-surveillance-ce-dimanche-la-crs-8-attendue-face-au-risque-de-pillages-20-12-2026-2ZA52YDBGBG7VFGT25QMMI2IAI.php" },
+    lpban:    { outlet: "Le Parisien",    title: "Manifestation du 19 décembre à Paris : le tribunal administratif confirme l’interdiction du parcours entre République et Nation", date: "2026-12-18", url: "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-de-la-manifestation-entre-republique-et-nation-18-12-2026-ZMUTI3UYVZFIRGRJA7WU7Q45HA.php" },
+    lp21d:    { outlet: "Le Parisien",    title: "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés", date: "2026-12-21", url: "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php" },
+    ansa19d:  { outlet: "ANSA Lombardia", title: "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano", date: "2026-12-19", url: "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html" },
+    ilg19d:   { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
+    mtparas:  { outlet: "MilanoToday",    title: "Parà a Milano fino a fine 2027, restano i 500 militari dopo i disordini", date: "2026-12-18", url: "https://www.milanotoday.it/politica/militari-milano-fine-2027.html" }
   },
 
   cities: {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "watch", label: "Tense", note: "Mon 19 Oct: pushing and insults at a rally in Piazza Duomo, heavy police checks in the square. Luxury boutiques on Via Montenapoleone stayed shut. The mayor expects more trouble, so avoid the centre in the evening." },
+      status: { level: "watch", label: "Quiet, patrolled", note: "Sat 19 Dec: a rally of about 100 people against the cost of living at Arco della Pace, with armoured vehicles and water cannons in Piazza Sempione. No violence reported in the headlines we saw. 500 paratroopers stay in the city until the end of 2027, so expect checks around Piazza Duomo and Piazza Sempione." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -110,20 +119,22 @@ window.P2P_DATA = {
         { t: "Sun 18 · 17:07", phase: "pieces", text: "Hundreds of youths in black return to Piazza Duomo in small groups. Experts call it “mini-blitz” tactics: fast hits where police aren't.", src: ["sky"] },
         { t: "Sun 18 · evening", phase: "pieces", text: "Carrefour in Via Torino, Decathlon in Piazza Castello and shops in Via Orefici and Via Dante are hit. Groups spread to Moscova and Corso Garibaldi.", src: ["ilpost", "sky"] },
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
-        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] }
+        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
+        { t: "Thu 17 Dec", phase: "after", text: "The 500 soldiers deployed after the October disorder will stay in Milan until 31 December 2027.", src: ["mtparas"] },
+        { t: "Sat 19 Dec", phase: "tension", text: "About 100 people rally against the cost of living at Arco della Pace. Armoured vehicles and water cannons are positioned in Piazza Sempione.", src: ["ansa19d", "ilg19d"] }
       ]
     },
 
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "active", label: "Curfew tonight", note: "Mon 19 Oct, 23:00–06:00: curfew for everyone around Place de la République and Les Halles (residents, workers, shopkeepers and emergency services exempt). Protests banned in several sectors from 20:00. New clashes and looting hit Paris on Sunday night." },
-      lastIncident: "2026-10-19T02:00:00+02:00",
+      status: { level: "watch", label: "Tense, patrolled", note: "Sat 19 Dec was largely calm: the République–Nation march was banned and only a static gathering at Cours de Vincennes was allowed. Riot unit CRS 8 was sent to Les Halles on Sun 20 Dec over looting fears, and a Mon 21 Dec protest had some disorder. Avoid République, Les Halles and the centre if a rally is called." },
+      lastIncident: "2026-12-21T23:00:00+01:00",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
       stats: {
-        crowd:      { value: "≈110,000", detail: "Paris march. Nationally 550,000 (Interior Ministry) or 800,000 (CGT). Unauthorised groups of several hundred to 1,000+.", src: ["ap", "f24"] },
-        arrests:    { value: "1,000+", detail: "Paris, whole weekend: 855 on Saturday, then 350 on Sunday and overnight. About 1,800 nationwide on Saturday alone.", src: ["lp1000", "ap", "lp350", "aj"] },
+        crowd:      { value: "≈110,000", detail: "Paris march. Nationally 550,000 (Interior Ministry) or 800,000 (CGT). Unauthorised groups of several hundred to 1,000+. On Sat 19 Dec: 5,500 in Paris (police) and 73,000 nationwide (police) or about 100,000 (student union).", src: ["ap", "f24", "fr3d19", "fig19d"] },
+        arrests:    { value: "1,000+", detail: "Paris, 17–18 Oct weekend: 855 on Saturday, then 350 on Sunday and overnight. About 1,800 nationwide on Saturday alone. Later day, Sat 19 Dec: 183 arrests in the Paris area by 22:00 (police) and 662 nationwide (Interior Minister, AFP).", src: ["lp1000", "ap", "lp350", "aj", "ici183", "fig19d"] },
         detained:   { value: 557, detail: "Still in custody in Paris after Saturday, per the Paris prosecutor. Fast-track trials began on Monday.", src: ["f24", "lp1000"] },
         injured:    { value: 15, detail: "13 police and gendarmes plus 2 firefighters in Paris. More than 500 nationwide. One marcher died of a heart attack; police do not link it to the violence.", src: ["ap", "f24"] },
         damage:     { value: "Hundreds of millions €", detail: "Retail federation figure, nationwide. No Paris-only figure yet. About 1,500 businesses hit nationwide.", src: ["f24", "afp"] },
@@ -175,7 +186,11 @@ window.P2P_DATA = {
         { t: "Sat 17 · night", phase: "after", text: "855 arrested in the Paris region. 13 officers and 2 firefighters injured.", src: ["ap"] },
         { t: "Sun 18", phase: "after", text: "557 still in custody. Macron vows to hold accountable those who “sought to bring down the Republic”.", src: ["f24", "npr"] },
         { t: "Sun 18 · night", phase: "pieces", text: "A second night of clashes and looting in Paris. 350 more arrests on Sunday and overnight.", src: ["lp350", "fi19"] },
-        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] }
+        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
+        { t: "Fri 18 Dec", phase: "tension", text: "The administrative court upholds the ban on the République–Nation march planned for Saturday. The prefecture offers a static gathering elsewhere.", src: ["lpban"] },
+        { t: "Sat 19 Dec", phase: "tension", text: "5,500 gather in Paris with “no major incident” per police; static gathering at Cours de Vincennes. 44 arrests by mid-afternoon, 183 in the Paris area by 22:00. 73,000 marched nationwide, 662 arrests.", src: ["fr3d19", "ici183", "fig19d"] },
+        { t: "Sun 20 Dec", phase: "tension", text: "Riot unit CRS 8 deployed around Les Halles against the risk of looting.", src: ["lpcrs8"] },
+        { t: "Mon 21 Dec", phase: "tension", text: "A protest held on the occasion of Macron's birthday turns disorderly, with “some excesses”. No figures or locations seen.", src: ["lp21d"] }
       ]
     }
   },
