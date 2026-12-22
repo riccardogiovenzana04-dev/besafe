@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-20T19:10:00+01:00",
+  checkedAt: "2026-12-22T07:10:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -25,6 +25,8 @@ window.P2P_DATA = {
     f24:      { outlet: "France 24",      title: "'Like we had a war': France left reeling after nationwide violent protests", date: "2026-10-18", url: "https://www.france24.com/en/france/20261018-like-we-had-a-war-france-left-reeling-after-nationwide-violent-protests" },
     aj:       { outlet: "Al Jazeera",     title: "Paris left reeling as student-led protests turn chaotic", date: "2026-10-18", url: "https://www.aljazeera.com/news/2026/10/18/paris-left-reeling-as-student-led-protests-turn-chaotic" },
     afp:      { outlet: "AFP via Yahoo",  title: "17 octobre : des pillages en marge des cortèges ont visé la grande distribution", date: "2026-10-18", url: "https://fr.news.yahoo.com/sport/17-octobre-pillages-marge-cort%C3%A8ges-071119570.html" },
+    lp21d:    { outlet: "Le Parisien",    title: "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés", date: "2026-12-21", url: "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php" },
+    ici183:   { outlet: "ICI (France Bleu)", title: "Mobilisation du 19 décembre : 183 personnes interpellées dans l'agglomération parisienne", date: "2026-12-19", url: "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-du-19-decembre-183-personnes-interpellees-dans-l-agglomeration-parisienne-9809020" },
     npr:      { outlet: "NPR",            title: "Macron vows to hold accountable those who 'sought to bring down the Republic'", date: "2026-10-17", url: "https://www.npr.org/2026/10/17/nx-s1-6006773/student-protests-france" },
     justice:  { outlet: "Ministère de la Justice", title: "Communiqué — Mouvement lycéen (bilan au 9 octobre)", date: "2026-10-09", url: "https://www.justice.gouv.fr/sites/default/files/2026-10/CP%20-%20Mouvement%20lyc%C3%A9en%20-%2009102026.pdf" },
     ansa19:   { outlet: "ANSA",           title: "Chiudono i negozi del lusso a Milano. I pm: 'Una rara violenza'", date: "2026-10-19", url: "https://www.ansa.it/sito/notizie/cronaca/2026/10/19/chiudono-i-negozi-del-lusso-a-milano.-i-pm-una-rara-violenza_0d0d286f-7f8f-420a-9737-2566da0ba8a2.html" },
@@ -148,7 +150,7 @@ window.P2P_DATA = {
 
       stats: {
         crowd:      { value: "≈110,000", detail: "Paris march. Nationally 550,000 (Interior Ministry) or 800,000 (CGT). Unauthorised groups of several hundred to 1,000+.", src: ["ap", "f24"] },
-        arrests:    { value: "1,000+", detail: "Paris, whole weekend: 855 on Saturday, then 350 on Sunday and overnight. About 1,800 nationwide on Saturday alone. By 15 Dec Le Monde reported “nearly 230 people” presented to justice over the 17 Oct looting (headline figure; split by age not seen).", src: ["lp1000", "ap", "lp350", "aj", "lm230"] },
+        arrests:    { value: "1,000+", detail: "Paris, whole weekend: 855 on Saturday, then 350 on Sunday and overnight. About 1,800 nationwide on Saturday alone. By 15 Dec Le Monde reported “nearly 230 people” presented to justice over the 17 Oct looting (headline figure; split by age not seen). Sat 19 Dec: 183 arrests in the Paris area by 22:00 per police (ICI), against 662 nationwide.", src: ["lp1000", "ap", "lp350", "aj", "lm230", "ici183"] },
         detained:   { value: 557, detail: "Still in custody in Paris after Saturday, per the Paris prosecutor. Fast-track trials began on Monday.", src: ["f24", "lp1000"] },
         injured:    { value: 15, detail: "13 police and gendarmes plus 2 firefighters in Paris. More than 500 nationwide. One marcher died of a heart attack; police do not link it to the violence.", src: ["ap", "f24"] },
         damage:     { value: "Hundreds of millions €", detail: "Retail federation figure, nationwide. No Paris-only figure yet. About 1,500 businesses hit nationwide.", src: ["f24", "afp"] },
@@ -212,7 +214,8 @@ window.P2P_DATA = {
         { t: "Fri 18 Dec", phase: "tension", text: "Le Monde: the courts confirm the ban on the République–Nation march. Separately, the Conseil d’État restores, for one day, the ban on gatherings around 16 Paris high schools, overturning the Paris administrative court. Interior Minister Nuñez says police will be “absolutely uncompromising” (headlines only).", src: ["lmjust", "lmce", "fig18"] },
         { t: "Sat 19 Dec · 14:00", phase: "tension", text: "The Interior Ministry counts 3,600 demonstrators in France at 14:00, 600 of them in Paris. France 24's live blog reports massive police checks at République and a rally dispersed in Montmartre (headlines only; no arrests or damage figures seen).", src: ["fi1219", "f24live"] },
         { t: "Sat 19 Dec · evening", phase: "after", text: "Police count 73,000 demonstrators in France (a student union says 100,000). Le Figaro headline: 662 arrests nationwide (no Paris figure seen), and Nuñez says “the situation is under control”. Al Jazeera reports tear gas fired as protests spread across France.", src: ["fi1219b", "fig1220", "fi1219c", "ajtear"] },
-        { t: "Sun 20 Dec", phase: "tension", text: "The CRS 8, a police unit specialised in urban violence, is deployed in Paris, and Le Parisien says Les Halles is under surveillance because of a risk of looting. No incident was reported in these headlines (headlines only; articles could not be opened).", src: ["fi1220crs", "lm1220crs", "lp1220halles"] }
+        { t: "Sun 20 Dec", phase: "tension", text: "The CRS 8, a police unit specialised in urban violence, is deployed in Paris, and Le Parisien says Les Halles is under surveillance because of a risk of looting. No incident was reported in these headlines (headlines only; articles could not be opened).", src: ["fi1220crs", "lm1220crs", "lp1220halles"] },
+        { t: "Mon 21 Dec", phase: "tension", text: "Le Parisien headline: a protest held on the occasion of Macron's 49th birthday “degenerates”, with “some excesses”. No place, figures or arrests seen (headline only; article could not be opened).", src: ["lp21d"] }
       ]
     }
   },
