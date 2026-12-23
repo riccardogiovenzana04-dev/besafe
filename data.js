@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-10-19T22:15:00+02:00",
+  checkedAt: "2026-12-23T07:10:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -31,14 +31,22 @@ window.P2P_DATA = {
     fi19:     { outlet: "franceinfo",     title: "Des couvre-feux partiels mis en place lundi soir à Paris, Lyon, Lille et Nice", date: "2026-10-19", url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/des-couvre-feux-partiels-mis-en-place-a-paris-lyon-lille-et-nice_8244511.html" },
     lp350:    { outlet: "Le Parisien",    title: "Violences à Paris : 350 interpellations à Paris dimanche et dans la nuit", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-350-interpellations-a-paris-dimanche-et-dans-la-nuit-des-deferements-attendus-ce-lundi-19-10-2026-FBOFK535CNFHHDZR57C23BFEW4.php" },
     lp1000:   { outlet: "Le Parisien",    title: "Violences à Paris : plus de 1 000 interpellations sur tout le week-end", date: "2026-10-19", url: "https://www.leparisien.fr/paris-75/violences-a-paris-plus-de-1-000-interpellations-sur-tout-le-week-end-des-comparutions-immediates-ce-lundi-19-10-2026-TOLNZYLH2VG47JMWJRYWTYAW2I.php" },
-    kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true }
+    kohen:    { outlet: "Kohen Avocats (law-firm blog)", title: "Dégâts à Paris après la manifestation du 17 octobre", date: "2026-10-18", url: "https://kohenavocats.fr/2026/10/18/degats-paris-manifestation-17-octobre-vitrine-brisee-commerce-pille-indemnisation-2026/", weak: true },
+    eur19d:   { outlet: "Euronews",       title: "Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi", date: "2026-12-19", url: "https://fr.euronews.com/2026/12/19/manifestations-en-france-entre-73-000-et-100-000-personnes-mobilisees-ce-samedi" },
+    fi19d:    { outlet: "franceinfo",     title: "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant (headline)", date: "2026-12-19", url: "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html" },
+    fg19d:    { outlet: "Le Figaro",      title: "Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France (headline)", date: "2026-12-20", url: "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219" },
+    lp19ban:  { outlet: "Le Parisien",    title: "Manifestation du 19 décembre à Paris : le tribunal administratif confirme l'interdiction du parcours entre République et Nation (headline)", date: "2026-12-18", url: "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-de-la-manifestation-entre-republique-et-nation-18-12-2026-ZMUTI3UYVZFIRGRJA7WU7Q45HA.php" },
+    lpcrs8:   { outlet: "Le Parisien",    title: "Mobilisation à Paris : les Halles sous surveillance ce dimanche, la CRS 8 attendue face au risque de pillages (headline)", date: "2026-12-20", url: "https://www.leparisien.fr/paris-75/mobilisation-a-paris-les-halles-sous-surveillance-ce-dimanche-la-crs-8-attendue-face-au-risque-de-pillages-20-12-2026-2ZA52YDBGBG7VFGT25QMMI2IAI.php" },
+    ansa19d:  { outlet: "ANSA Lombardia", title: "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano (headline)", date: "2026-12-19", url: "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html" },
+    ig19d:    { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione (headline)", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
+    mt18d:    { outlet: "MilanoToday",    title: "Parà a Milano fino a fine 2027, restano i 500 militari dopo i disordini (headline)", date: "2026-12-18", url: "https://www.milanotoday.it/politica/militari-milano-fine-2027.html" }
   },
 
   cities: {
     milano: {
       name: "Milano",
       center: [45.4668, 9.1880], zoom: 15,
-      status: { level: "watch", label: "Tense", note: "Mon 19 Oct: pushing and insults at a rally in Piazza Duomo, heavy police checks in the square. Luxury boutiques on Via Montenapoleone stayed shut. The mayor expects more trouble, so avoid the centre in the evening." },
+      status: { level: "watch", label: "Heavy security", note: "Sat 19 Dec: a small cost-of-living rally of about 100 people at the Arco della Pace, with armoured vehicles and water cannon on Piazza Sempione (headline reports, no violence reported). About 500 soldiers stay in the city until the end of 2027. Expect checks around Piazza Duomo and the Arco della Pace when rallies are called." },
       lastIncident: "2026-10-19T18:00:00+02:00",
       event: "“Italia in piazza” against the cost of living, Sat 17 Oct; looting raids by youth groups, Sun 18 Oct",
 
@@ -110,15 +118,17 @@ window.P2P_DATA = {
         { t: "Sun 18 · 17:07", phase: "pieces", text: "Hundreds of youths in black return to Piazza Duomo in small groups. Experts call it “mini-blitz” tactics: fast hits where police aren't.", src: ["sky"] },
         { t: "Sun 18 · evening", phase: "pieces", text: "Carrefour in Via Torino, Decathlon in Piazza Castello and shops in Via Orefici and Via Dante are hit. Groups spread to Moscova and Corso Garibaldi.", src: ["ilpost", "sky"] },
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
-        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] }
+        { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
+        { t: "Thu 17 Dec", phase: "after", text: "The 500 soldiers deployed after the October disorder will stay in Milan until 31 Dec 2027.", src: ["mt18d"] },
+        { t: "Sat 19 Dec", phase: "peace", text: "A cost-of-living rally of about 100 people at the Arco della Pace; armoured vehicles and water cannon positioned on Piazza Sempione. No incidents were reported in the headlines we found.", src: ["ansa19d", "ig19d"] }
       ]
     },
 
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "active", label: "Curfew tonight", note: "Mon 19 Oct, 23:00–06:00: curfew for everyone around Place de la République and Les Halles (residents, workers, shopkeepers and emergency services exempt). Protests banned in several sectors from 20:00. New clashes and looting hit Paris on Sunday night." },
-      lastIncident: "2026-10-19T02:00:00+02:00",
+      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
+      lastIncident: "2026-12-21",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
       stats: {
@@ -175,7 +185,10 @@ window.P2P_DATA = {
         { t: "Sat 17 · night", phase: "after", text: "855 arrested in the Paris region. 13 officers and 2 firefighters injured.", src: ["ap"] },
         { t: "Sun 18", phase: "after", text: "557 still in custody. Macron vows to hold accountable those who “sought to bring down the Republic”.", src: ["f24", "npr"] },
         { t: "Sun 18 · night", phase: "pieces", text: "A second night of clashes and looting in Paris. 350 more arrests on Sunday and overnight.", src: ["lp350", "fi19"] },
-        { t: "Mon 19", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] }
+        { t: "Mon 19 Oct", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
+        { t: "Fri 18 Dec", phase: "tension", text: "The administrative court confirms the ban on the République–Nation march planned for Sat 19 Dec; the prefecture offers a static rally elsewhere. About 70,000 police and gendarmes are mobilised nationwide.", src: ["lp19ban", "fi19d"] },
+        { t: "Sat 19 Dec", phase: "after", text: "Police count about 5,500 marchers in Paris and 73,000 in France (a student union says 100,000). 662 arrests nationwide so far; no Paris total was published in the sources we could read.", src: ["eur19d", "fi19d", "fg19d"] },
+        { t: "Sun 20 Dec", phase: "tension", text: "Les Halles placed under watch, with riot unit CRS 8 deployed over looting fears.", src: ["lpcrs8"] }
       ]
     }
   },
