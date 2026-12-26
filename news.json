@@ -1,82 +1,96 @@
 {
- "updatedAt": "2026-12-26T13:48:11+00:00",
+ "updatedAt": "2026-12-26T18:40:54+00:00",
  "items": [
+  {
+   "city": "paris",
+   "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+   "published": "2026-12-26T19:09:52+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Paris : 28 interpellations ce samedi après des « manifestations sauvages » relayées sur les réseaux sociaux",
+   "outlet": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php",
+   "published": "2026-12-26T18:40:54+00:00"
+  },
   {
    "city": "paris",
    "title": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Manifestations du 19 décembre : le chiffre d’affaires des commerçants en baisse de 40 % par rapport à l’année dernière",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/economie/manifestations-du-19-decembre-le-chiffre-daffaires-des-commercants-en-baisse-de-40-par-rapport-a-lannee-derniere-20-12-2026-D2WPAWS5RFEXZK6IZ6PIXOGAIM.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Manifestations contre la vie chère : « Hamza La Douane » blessé à Paris après une charge des forces de l’ordre",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/manifestations-contre-la-vie-chere-hamza-la-douane-blesse-a-paris-dans-une-charge-des-forces-de-lordre-20-12-2026-T4ILNE75RJGUTAC4ECV4RCZJRQ.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Mobilisation à Paris : les Halles sous surveillance ce dimanche, la CRS 8 attendue face au risque de pillages",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/mobilisation-a-paris-les-halles-sous-surveillance-ce-dimanche-la-crs-8-attendue-face-au-risque-de-pillages-20-12-2026-2ZA52YDBGBG7VFGT25QMMI2IAI.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Shopping de Noël d’un côté, manif contre la vie chère de l’autre… À Paris, le récit d’un étrange samedi",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/shopping-de-noel-dun-cote-manif-contre-la-vie-chere-de-lautre-a-paris-le-recit-dun-etrange-samedi-19-12-2026-OSHUULOX2VCVDCTCCFB4K76ANM.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Mobilisation du 19 décembre : « On nous a parqués dans une cage à ciel ouvert », dénoncent des manifestants « statiques » à Paris",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/politique/mobilisation-du-19-decembre-on-nous-a-parques-dans-une-cage-a-ciel-ouvert-denoncent-des-manifestants-statiques-a-paris-19-12-2026-QEQ5S6HYYVCFZPHBNBZ4I4UBX4.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "« Surveiller des figurines, c’est lunaire » : pillées le 17 octobre, les boutiques « geek » de Paris rouvrent malgré la manifestation",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/surveiller-des-figurines-cest-lunaire-pillees-le-17-octobre-les-boutiques-geek-de-paris-rouvrent-malgre-la-manifestation-19-12-2026-RS6UDX6GIJCDNJROCHPD3U76Y4.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards »",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/manifestation-du-19-decembre-plusieurs-gares-rer-fermees-ce-samedi-on-sen-prend-encore-aux-banlieusards-19-12-2026-EYMMJRYKZJHJVNL5DUWKQ5V5XU.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Manifestation du 19 décembre à Paris : le tribunal administratif confirme l’interdiction du parcours entre République et Nation",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-de-la-manifestation-entre-republique-et-nation-18-12-2026-ZMUTI3UYVZFIRGRJA7WU7Q45HA.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Soupçonné d’être un black bloc, un policier échappe à son procès grâce à un vice de forme",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/soupconne-detre-un-black-bloc-un-policier-echappe-a-son-proces-grace-a-un-vice-de-forme-18-12-2026-WKKR74UDEZHM3DNWLLXHHAO7XU.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
    "title": "Manifestations du 19 décembre : « Le 17 octobre est dans toutes les têtes » des commerçants inquiets pour leur dernier samedi avant Noël",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/economie/consommation/manifestations-du-19-decembre-le-17-octobre-est-dans-toutes-les-tetes-des-commercants-inquiets-pour-leur-dernier-samedi-avant-noel-18-12-2026-QZVGAMDZ7FEZHFI276UL55XX24.php",
-   "published": "2026-12-26T13:48:11+00:00"
+   "published": "2026-12-26T18:40:54+00:00"
   },
   {
    "city": "paris",
@@ -336,41 +350,6 @@
    "outlet": "franceinfo",
    "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
    "published": "2026-12-19T20:41:06+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Milan-Como: brutto infortunio per Gila, esce dal campo in barella",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/19/milan-como-brutto-infortunio-per-gila-esce-dal-campo-in-barella_8bd2aac0-985a-4bc2-8586-ef202465961d.html",
-   "published": "2026-12-19T18:42:00+01:00"
-  },
-  {
-   "city": "paris",
-   "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
-   "outlet": "franceinfo",
-   "url": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-19T17:14:41+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html",
-   "published": "2026-12-19T16:39:18+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55",
-   "published": "2026-12-19T15:45:42+00:00"
-  },
-  {
-   "city": "paris",
-   "title": "Pillages du 17 octobre : près de 230 personnes poursuivies, la procureure de Paris s’organise en cas d’une récidive ce week-end",
-   "outlet": "Le Parisien",
-   "url": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-pres-de-230-personnes-poursuivies-la-procureure-de-paris-craint-une-recidive-ce-week-end-15-12-2026-I7G2HSJRCRBQHET5LGVFFYZURE.php",
-   "published": "2026-12-19T14:42:13+00:00"
   }
  ]
 }
