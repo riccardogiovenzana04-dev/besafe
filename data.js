@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-23T07:10:00+01:00",
+  checkedAt: "2026-12-27T07:04:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -36,6 +36,8 @@ window.P2P_DATA = {
     fi19d:    { outlet: "franceinfo",     title: "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant (headline)", date: "2026-12-19", url: "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html" },
     fg19d:    { outlet: "Le Figaro",      title: "Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France (headline)", date: "2026-12-20", url: "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219" },
     lp19ban:  { outlet: "Le Parisien",    title: "Manifestation du 19 décembre à Paris : le tribunal administratif confirme l'interdiction du parcours entre République et Nation (headline)", date: "2026-12-18", url: "https://www.leparisien.fr/paris-75/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-de-la-manifestation-entre-republique-et-nation-18-12-2026-ZMUTI3UYVZFIRGRJA7WU7Q45HA.php" },
+    lm26d:    { outlet: "Le Monde",       title: "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police (headline)", date: "2026-12-26", url: "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html" },
+    lp26d:    { outlet: "Le Parisien",    title: "Paris : 28 interpellations ce samedi après des « manifestations sauvages » relayées sur les réseaux sociaux (headline)", date: "2026-12-26", url: "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php" },
     lpcrs8:   { outlet: "Le Parisien",    title: "Mobilisation à Paris : les Halles sous surveillance ce dimanche, la CRS 8 attendue face au risque de pillages (headline)", date: "2026-12-20", url: "https://www.leparisien.fr/paris-75/mobilisation-a-paris-les-halles-sous-surveillance-ce-dimanche-la-crs-8-attendue-face-au-risque-de-pillages-20-12-2026-2ZA52YDBGBG7VFGT25QMMI2IAI.php" },
     ansa19d:  { outlet: "ANSA Lombardia", title: "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano (headline)", date: "2026-12-19", url: "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html" },
     ig19d:    { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione (headline)", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
@@ -127,8 +129,8 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
-      lastIncident: "2026-12-21",
+      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. On the night of Sat 26 Dec, unannounced gatherings called on social media led to 28 arrests and some street damage; police say calm returned. Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
+      lastIncident: "2026-12-26",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
       stats: {
@@ -188,7 +190,8 @@ window.P2P_DATA = {
         { t: "Mon 19 Oct", phase: "tension", text: "Curfew from 23:00 to 06:00 around République and Les Halles, and protests banned in several sectors from 20:00. Partial curfews also in Lyon, Lille and Nice.", src: ["fi19"] },
         { t: "Fri 18 Dec", phase: "tension", text: "The administrative court confirms the ban on the République–Nation march planned for Sat 19 Dec; the prefecture offers a static rally elsewhere. About 70,000 police and gendarmes are mobilised nationwide.", src: ["lp19ban", "fi19d"] },
         { t: "Sat 19 Dec", phase: "after", text: "Police count about 5,500 marchers in Paris and 73,000 in France (a student union says 100,000). 662 arrests nationwide so far; no Paris total was published in the sources we could read.", src: ["eur19d", "fi19d", "fg19d"] },
-        { t: "Sun 20 Dec", phase: "tension", text: "Les Halles placed under watch, with riot unit CRS 8 deployed over looting fears.", src: ["lpcrs8"] }
+        { t: "Sun 20 Dec", phase: "tension", text: "Les Halles placed under watch, with riot unit CRS 8 deployed over looting fears.", src: ["lpcrs8"] },
+        { t: "Sat 26 Dec", phase: "tension", text: "Unannounced gatherings called on social media lead to damage in the streets of Paris. The prefecture reports 28 arrests and says police acted quickly and calm returned. No injury or damage figure was published in the sources we could read.", src: ["lm26d", "lp26d"] }
       ]
     }
   },
