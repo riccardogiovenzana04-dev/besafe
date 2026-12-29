@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-27T07:04:00+01:00",
+  checkedAt: "2026-12-29T07:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -41,6 +41,8 @@ window.P2P_DATA = {
     lpcrs8:   { outlet: "Le Parisien",    title: "Mobilisation à Paris : les Halles sous surveillance ce dimanche, la CRS 8 attendue face au risque de pillages (headline)", date: "2026-12-20", url: "https://www.leparisien.fr/paris-75/mobilisation-a-paris-les-halles-sous-surveillance-ce-dimanche-la-crs-8-attendue-face-au-risque-de-pillages-20-12-2026-2ZA52YDBGBG7VFGT25QMMI2IAI.php" },
     ansa19d:  { outlet: "ANSA Lombardia", title: "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano (headline)", date: "2026-12-19", url: "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html" },
     ig19d:    { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione (headline)", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
+    fig27:    { outlet: "Le Figaro",      title: "Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive (headline)", date: "2026-12-27", url: "https://www.lefigaro.fr/actualite-france/violence-sociale-alerte-aux-manifestations-sauvages-dans-paris-la-prefecture-de-police-sur-le-qui-vive-20261227" },
+    mt28:     { outlet: "MilanoToday",    title: "Corteo pro Cuba davanti al consolato Usa a Milano: in mille in corteo in centro (headline)", date: "2026-12-28", url: "https://www.milanotoday.it/cronaca/corteo-cuba-2026.html" },
     mt18d:    { outlet: "MilanoToday",    title: "Parà a Milano fino a fine 2027, restano i 500 militari dopo i disordini (headline)", date: "2026-12-18", url: "https://www.milanotoday.it/politica/militari-milano-fine-2027.html" }
   },
 
@@ -122,7 +124,8 @@ window.P2P_DATA = {
         { t: "Sun 18 · 19:51", phase: "after", text: "160 taken to the Questura, 80% of them minors. The total later passes 200.", src: ["sky"] },
         { t: "Sun 18 · night", phase: "after", text: "Meloni calls a public-order meeting at Palazzo Chigi. Mayor Sala and Interior Minister Piantedosi clash over police numbers.", src: ["sky", "ansa"] },
         { t: "Thu 17 Dec", phase: "after", text: "The 500 soldiers deployed after the October disorder will stay in Milan until 31 Dec 2027.", src: ["mt18d"] },
-        { t: "Sat 19 Dec", phase: "peace", text: "A cost-of-living rally of about 100 people at the Arco della Pace; armoured vehicles and water cannon positioned on Piazza Sempione. No incidents were reported in the headlines we found.", src: ["ansa19d", "ig19d"] }
+        { t: "Sat 19 Dec", phase: "peace", text: "A cost-of-living rally of about 100 people at the Arco della Pace; armoured vehicles and water cannon positioned on Piazza Sempione. No incidents were reported in the headlines we found.", src: ["ansa19d", "ig19d"] },
+        { t: "Mon 28 Dec", phase: "peace", text: "About 1,000 people march through the centre to the US consulate over the US attack on Cuba. No clashes in the headline.", src: ["mt28"] }
       ]
     },
 
@@ -191,7 +194,8 @@ window.P2P_DATA = {
         { t: "Fri 18 Dec", phase: "tension", text: "The administrative court confirms the ban on the République–Nation march planned for Sat 19 Dec; the prefecture offers a static rally elsewhere. About 70,000 police and gendarmes are mobilised nationwide.", src: ["lp19ban", "fi19d"] },
         { t: "Sat 19 Dec", phase: "after", text: "Police count about 5,500 marchers in Paris and 73,000 in France (a student union says 100,000). 662 arrests nationwide so far; no Paris total was published in the sources we could read.", src: ["eur19d", "fi19d", "fg19d"] },
         { t: "Sun 20 Dec", phase: "tension", text: "Les Halles placed under watch, with riot unit CRS 8 deployed over looting fears.", src: ["lpcrs8"] },
-        { t: "Sat 26 Dec", phase: "tension", text: "Unannounced gatherings called on social media lead to damage in the streets of Paris. The prefecture reports 28 arrests and says police acted quickly and calm returned. No injury or damage figure was published in the sources we could read.", src: ["lm26d", "lp26d"] }
+        { t: "Sat 26 Dec", phase: "tension", text: "Unannounced gatherings called on social media lead to damage in the streets of Paris. The prefecture reports 28 arrests and says police acted quickly and calm returned. No injury or damage figure was published in the sources we could read.", src: ["lm26d", "lp26d"] },
+        { t: "Sun 27 Dec", phase: "tension", text: "Police are on alert for more unannounced protests in Paris.", src: ["fig27"] }
       ]
     }
   },
