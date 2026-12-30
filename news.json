@@ -1,19 +1,47 @@
 {
- "updatedAt": "2026-12-30T09:56:33+00:00",
+ "updatedAt": "2026-12-30T17:33:15+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Paris : 28 interpellations ce samedi après des « manifestations sauvages » relayées sur les réseaux sociaux",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php",
-   "published": "2026-12-30T09:56:33+00:00"
+   "published": "2026-12-30T17:33:15+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php",
-   "published": "2026-12-30T09:56:33+00:00"
+   "published": "2026-12-30T17:33:15+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Pourquoi le décret autorisant les directeurs académiques à engager seuls des conseils de discipline contre un élève de lycée inquiète",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/30/lycees-pourquoi-le-decret-autorisant-les-directeurs-academiques-a-engager-seuls-des-conseils-de-discipline-suscite-des-inquietudes_6826616_3224.html",
+   "published": "2026-12-30T17:31:08+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes",
+   "outlet": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html",
+   "published": "2026-12-30T17:00:22+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/police/il-a-le-profil-parfait-pour-cette-fonction-l-ancien-prefet-de-police-de-paris-didier-lallement-nomme-a-la-commission-de-qualification-des-emeutes_8350076.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-30T16:25:49+01:00"
+  },
+  {
+   "city": "paris",
+   "title": "\"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ils-ont-pris-du-retard-on-essaie-de-le-pallier-face-aux-blocages-dans-les-lycees-des-professeurs-proposent-des-cours-de-soutien-scolaire-sur-la-base-du-volontariat_8349521.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-30T12:46:46+01:00"
   },
   {
    "city": "paris",
@@ -266,27 +294,6 @@
    "outlet": "MilanoToday",
    "url": "https://www.milanotoday.it/politica/scontro-la-russa-sala-majorino-militari.html",
    "published": "2026-12-23T19:17:10+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Sala all’attacco su La Russa: \"Calci in faccia Milano non se ne fa dare, proroga militari imposta dall'alto\"",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/politica/beppe-sala-risponde-la-russa-para.html",
-   "published": "2026-12-23T14:54:12+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "Caso militari, Sala e l’affondo su La Russa: “Milano non si fa dare calci in faccia, neppure dal presidente del Senato”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/politica/sala-la-russa-militari-r3rw1i8n",
-   "published": "2026-12-23T14:04:01+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Rebus candidato centrodestra a Milano, Tajani spinge ancora su Perego: “Giovane e milanese, sa gestire tema sicurezza”",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/politica/comunali-centrodestra-perego-tajani-o68o53wh",
-   "published": "2026-12-23T10:37:52+00:00"
   }
  ]
 }
