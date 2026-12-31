@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-29T07:05:00+01:00",
+  checkedAt: "2026-12-31T19:05:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -43,7 +43,9 @@ window.P2P_DATA = {
     ig19d:    { outlet: "Il Giorno",      title: "Milano, presidio contro il carovita all'Arco della Pace: blindati e idranti in piazza Sempione (headline)", date: "2026-12-19", url: "https://www.ilgiorno.it/milano/cronaca/presidio-contro-carovita-arco-della-pace-pwy1vt55" },
     fig27:    { outlet: "Le Figaro",      title: "Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive (headline)", date: "2026-12-27", url: "https://www.lefigaro.fr/actualite-france/violence-sociale-alerte-aux-manifestations-sauvages-dans-paris-la-prefecture-de-police-sur-le-qui-vive-20261227" },
     mt28:     { outlet: "MilanoToday",    title: "Corteo pro Cuba davanti al consolato Usa a Milano: in mille in corteo in centro (headline)", date: "2026-12-28", url: "https://www.milanotoday.it/cronaca/corteo-cuba-2026.html" },
-    mt18d:    { outlet: "MilanoToday",    title: "Parà a Milano fino a fine 2027, restano i 500 militari dopo i disordini (headline)", date: "2026-12-18", url: "https://www.milanotoday.it/politica/militari-milano-fine-2027.html" }
+    mt18d:    { outlet: "MilanoToday",    title: "Parà a Milano fino a fine 2027, restano i 500 militari dopo i disordini (headline)", date: "2026-12-18", url: "https://www.milanotoday.it/politica/militari-milano-fine-2027.html" },
+    lp21d:    { outlet: "Le Parisien",    title: "Paris : une manifestation « à l'occasion des 49 ans d'Emmanuel Macron » dégénère, quelques débordements constatés (headline)", date: "2026-12-21", url: "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php" },
+    fig31:    { outlet: "Le Figaro",      title: "Nouvel An : face aux risques de pillages et de violences urbaines, policiers et gendarmes mobilisés en nombre (headline)", date: "2026-12-31", url: "https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230" }
   },
 
   cities: {
@@ -132,7 +134,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. On the night of Sat 26 Dec, unannounced gatherings called on social media led to 28 arrests and some street damage; police say calm returned. Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
+      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. On the night of Sat 26 Dec, unannounced gatherings called on social media led to 28 arrests and some street damage; police say calm returned. For New Year's Eve about 90,000 police and gendarmes are mobilised nationwide over fears of looting and urban violence (headline). Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
       lastIncident: "2026-12-26",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -195,7 +197,9 @@ window.P2P_DATA = {
         { t: "Sat 19 Dec", phase: "after", text: "Police count about 5,500 marchers in Paris and 73,000 in France (a student union says 100,000). 662 arrests nationwide so far; no Paris total was published in the sources we could read.", src: ["eur19d", "fi19d", "fg19d"] },
         { t: "Sun 20 Dec", phase: "tension", text: "Les Halles placed under watch, with riot unit CRS 8 deployed over looting fears.", src: ["lpcrs8"] },
         { t: "Sat 26 Dec", phase: "tension", text: "Unannounced gatherings called on social media lead to damage in the streets of Paris. The prefecture reports 28 arrests and says police acted quickly and calm returned. No injury or damage figure was published in the sources we could read.", src: ["lm26d", "lp26d"] },
-        { t: "Sun 27 Dec", phase: "tension", text: "Police are on alert for more unannounced protests in Paris.", src: ["fig27"] }
+        { t: "Sun 27 Dec", phase: "tension", text: "Police are on alert for more unannounced protests in Paris.", src: ["fig27"] },
+        { t: "Mon 21 Dec", phase: "tension", text: "A protest held on the occasion of Emmanuel Macron's birthday degenerates, with some disorder reported (headline only; no figures or locations read).", src: ["lp21d"] },
+        { t: "Thu 31 Dec", phase: "tension", text: "Police and gendarmes are mobilised in large numbers (about 90,000 nationwide, per the headline) for New Year's Eve over the risk of looting and urban violence.", src: ["fig31"] }
       ]
     }
   },
