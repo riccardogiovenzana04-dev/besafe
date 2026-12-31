@@ -1,26 +1,33 @@
 {
- "updatedAt": "2026-12-31T03:36:06+00:00",
+ "updatedAt": "2026-12-31T11:37:43+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Garantie émeutes : l’ex-préfet de police de Paris Didier Lallement nommé expert",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/garantie-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert-30-12-2026-FDHKC5W55BE6XMYT3DDEK2CWN4.php",
-   "published": "2026-12-31T03:36:06+00:00"
+   "published": "2026-12-31T11:37:43+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 28 interpellations ce samedi après des « manifestations sauvages » relayées sur les réseaux sociaux",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php",
-   "published": "2026-12-31T03:36:06+00:00"
+   "published": "2026-12-31T11:37:43+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php",
-   "published": "2026-12-31T03:36:06+00:00"
+   "published": "2026-12-31T11:37:43+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "Nouvel An : face aux risques de pillages et de violences urbaines, policiers et gendarmes mobilisés en nombre",
+   "outlet": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230",
+   "published": "2026-12-31T09:09:08+01:00"
   },
   {
    "city": "paris",
@@ -287,20 +294,6 @@
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/manifestations-du-19-decembre-un-peu-demunis-les-commercants-du-centre-de-paris-entre-crainte-et-amertume-18-12-2026-OW72BYLQFRAYRLQA6B3ZNY5YKM.php",
    "published": "2026-12-25T01:08:55+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Scontro tra auto e tram che deraglia, tre feriti lievi a Milano",
-   "outlet": "ANSA Lombardia",
-   "url": "https://www.ansa.it/lombardia/notizie/2026/12/24/scontro-tra-auto-e-tram-che-deraglia-tre-feriti-lievi-a-milano_dafa7290-5801-47e7-935f-a0549ca0ad64.html",
-   "published": "2026-12-24T11:06:16+01:00"
-  },
-  {
-   "city": "milano",
-   "title": "È scontro sulla nuova primaria. Sul bilancio pesa il maxi mutuo: \"Ogni aula costerà 1,2 milioni\"",
-   "outlet": "Il Giorno",
-   "url": "https://www.ilgiorno.it/milano/cronaca/e-scontro-sulla-nuova-primaria-c461a626",
-   "published": "2026-12-24T05:12:54+00:00"
   }
  ]
 }
