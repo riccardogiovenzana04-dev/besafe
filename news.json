@@ -1,26 +1,33 @@
 {
- "updatedAt": "2027-01-01T16:06:45+00:00",
+ "updatedAt": "2027-01-01T22:16:44+00:00",
  "items": [
   {
    "city": "paris",
    "title": "Nouveau scandale à l’école des officiers de police : des écrits font l’apologie des tirs de LBD sur les manifestants",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/nouveau-scandale-a-lecole-des-officiers-de-police-des-ecrits-font-lapologie-des-tirs-de-lbd-sur-les-manifestants-01-01-2027-XLPBY76G2RAHJCPRPEX3F4G24M.php",
-   "published": "2027-01-01T16:06:45+00:00"
+   "published": "2027-01-01T22:16:44+00:00"
   },
   {
    "city": "paris",
    "title": "Garantie émeutes : l’ex-préfet de police de Paris Didier Lallement nommé expert",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/faits-divers/garantie-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert-30-12-2026-FDHKC5W55BE6XMYT3DDEK2CWN4.php",
-   "published": "2027-01-01T16:06:45+00:00"
+   "published": "2027-01-01T22:16:44+00:00"
   },
   {
    "city": "paris",
    "title": "Paris : 28 interpellations ce samedi après des « manifestations sauvages » relayées sur les réseaux sociaux",
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php",
-   "published": "2027-01-01T16:06:45+00:00"
+   "published": "2027-01-01T22:16:44+00:00"
+  },
+  {
+   "city": "paris",
+   "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
+   "outlet": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html#xtor=RSS-3-[lestitres]",
+   "published": "2027-01-01T17:41:52+01:00"
   },
   {
    "city": "milano",
@@ -31,7 +38,7 @@
   },
   {
    "city": "milano",
-   "title": "Veglione di Capodanno a Milano, ventenne accoltellato in corso Vittorio Emanuele: indaga la polizia",
+   "title": "Capodanno a Milano, ventenne accoltellato in corso Vittorio Emanuele: indaga la polizia",
    "outlet": "Il Giorno",
    "url": "https://www.ilgiorno.it/milano/cronaca/ventenne-accoltellato-corso-vittorio-emanuele-milano-capodanno-concerto-tmc5d93y",
    "published": "2027-01-01T07:26:20+00:00"
@@ -294,13 +301,6 @@
    "outlet": "Le Parisien",
    "url": "https://www.leparisien.fr/paris-75/casseur-payeur-la-justice-suspend-la-decision-de-la-region-ile-de-france-de-couper-les-aides-aux-lyceens-auteurs-de-violences-18-12-2026-JMQDBR7OJNCDLD2GU66XZKLK7A.php",
    "published": "2026-12-26T00:37:31+00:00"
-  },
-  {
-   "city": "milano",
-   "title": "Scontro tra due auto a Natale a Milano: cinque feriti, soccorsa anche una bambina",
-   "outlet": "MilanoToday",
-   "url": "https://www.milanotoday.it/cronaca/incidente-stradale/natale-via-teodosio-via-porpora-2026.html",
-   "published": "2026-12-25T17:27:00+01:00"
   }
  ]
 }
