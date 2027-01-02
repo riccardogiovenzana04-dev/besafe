@@ -13,7 +13,7 @@
     not the exact shop door.
 */
 window.P2P_DATA = {
-  checkedAt: "2026-12-31T19:05:00+01:00",
+  checkedAt: "2027-01-02T07:04:00+01:00",
 
   SOURCES: {
     ilpost:   { outlet: "Il Post",        title: "Cosa è successo a Milano in due giorni di saccheggi e disordini", date: "2026-10-19", url: "https://www.ilpost.it/2026/10/19/milano-devastazioni-saccheggi-scontri-negozi-polizia-manifestazione/" },
@@ -45,7 +45,8 @@ window.P2P_DATA = {
     mt28:     { outlet: "MilanoToday",    title: "Corteo pro Cuba davanti al consolato Usa a Milano: in mille in corteo in centro (headline)", date: "2026-12-28", url: "https://www.milanotoday.it/cronaca/corteo-cuba-2026.html" },
     mt18d:    { outlet: "MilanoToday",    title: "Parà a Milano fino a fine 2027, restano i 500 militari dopo i disordini (headline)", date: "2026-12-18", url: "https://www.milanotoday.it/politica/militari-milano-fine-2027.html" },
     lp21d:    { outlet: "Le Parisien",    title: "Paris : une manifestation « à l'occasion des 49 ans d'Emmanuel Macron » dégénère, quelques débordements constatés (headline)", date: "2026-12-21", url: "https://www.leparisien.fr/paris-75/paris-une-manifestation-a-loccasion-des-49-ans-demmanuel-macron-degenere-quelques-debordements-constates-21-12-2026-ICQPHT4TG5GOLMNTF2QMXMJ3BY.php" },
-    fig31:    { outlet: "Le Figaro",      title: "Nouvel An : face aux risques de pillages et de violences urbaines, policiers et gendarmes mobilisés en nombre (headline)", date: "2026-12-31", url: "https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230" }
+    fig31:    { outlet: "Le Figaro",      title: "Nouvel An : face aux risques de pillages et de violences urbaines, policiers et gendarmes mobilisés en nombre (headline)", date: "2026-12-31", url: "https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230" },
+    fi0101:   { outlet: "franceinfo",     title: "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" (headline)", date: "2027-01-01", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html" }
   },
 
   cities: {
@@ -134,7 +135,7 @@ window.P2P_DATA = {
     paris: {
       name: "Paris",
       center: [48.8680, 2.3420], zoom: 13,
-      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. On the night of Sat 26 Dec, unannounced gatherings called on social media led to 28 arrests and some street damage; police say calm returned. For New Year's Eve about 90,000 police and gendarmes are mobilised nationwide over fears of looting and urban violence (headline). Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
+      status: { level: "watch", label: "Tense, heavy police", note: "Sat 19 Dec: the République–Nation march was banned (court upheld it) and only a static rally was allowed; police counted about 5,500 people in Paris. Les Halles was put under watch on Sun 20 Dec with riot unit CRS 8 over looting fears. On the night of Sat 26 Dec, unannounced gatherings called on social media led to 28 arrests and some street damage; police say calm returned. For New Year's Eve about 90,000 police and gendarmes are mobilised nationwide over fears of looting and urban violence (headline). From Mon 4 Jan the prefecture bans gatherings near high schools and university sites over continuing disorder and blockades (franceinfo headline; exact sites not read). Avoid République and Les Halles when a rally is called; the October curfew is not confirmed to still be in force." },
       lastIncident: "2026-12-26",
       event: "National day of action against the cost of living, Sat 17 Oct, then a second night of looting on Sun 18 Oct",
 
@@ -199,7 +200,8 @@ window.P2P_DATA = {
         { t: "Sat 26 Dec", phase: "tension", text: "Unannounced gatherings called on social media lead to damage in the streets of Paris. The prefecture reports 28 arrests and says police acted quickly and calm returned. No injury or damage figure was published in the sources we could read.", src: ["lm26d", "lp26d"] },
         { t: "Sun 27 Dec", phase: "tension", text: "Police are on alert for more unannounced protests in Paris.", src: ["fig27"] },
         { t: "Mon 21 Dec", phase: "tension", text: "A protest held on the occasion of Emmanuel Macron's birthday degenerates, with some disorder reported (headline only; no figures or locations read).", src: ["lp21d"] },
-        { t: "Thu 31 Dec", phase: "tension", text: "Police and gendarmes are mobilised in large numbers (about 90,000 nationwide, per the headline) for New Year's Eve over the risk of looting and urban violence.", src: ["fig31"] }
+        { t: "Thu 31 Dec", phase: "tension", text: "Police and gendarmes are mobilised in large numbers (about 90,000 nationwide, per the headline) for New Year's Eve over the risk of looting and urban violence.", src: ["fig31"] },
+        { t: "Fri 1 Jan", phase: "tension", text: "The Paris prefecture announces a ban on gatherings near high schools and university sites from Monday 4 Jan, citing continuing disorder and blockades (headline only; the list of sites was not read).", src: ["fi0101"] }
       ]
     }
   },
